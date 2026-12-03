@@ -1,10 +1,8 @@
 
 
 
-Original Units:
+If a icon does not appear here it is most likely a original icon drawn by me.
 
-*Spaceborn Railgun
-*Patrol Ship
 
 Units:
 [Rocket Ship] https://cdn-icons-png.flaticon.com/512/6917/6917016.png
@@ -21,7 +19,11 @@ Religions:
 Techs:
 [Fertilizers] https://www.magnific.com/icon/compostable_5367849#fromView=search&page=1&position=7&uuid=d54395d8-d568-4bb4-9390-2e18c886aed4
 [Magnetic Launch Systems] https://www.magnific.com/icon/rotate_10591040#fromView=search&page=1&position=5&uuid=24a9f83c-3129-4c26-8f44-a80a58bab250
+[Psychics Arts] https://www.flaticon.com/free-icon/mind_10083876
 
+Policy Icons:
+<a href="https://www.flaticon.com/free-icons/chemistry" title="chemistry icons">Chemistry icons created by Magnific - Flaticon</a>
+<a href="https://www.flaticon.com/free-icons/chemical" title="chemical icons">Chemical icons created by Magnific - Flaticon</a>
 
 Resource Icons:
 [Space Ice] https://www.flaticon.com/free-icon/ice-cube_2458112
@@ -31,7 +33,7 @@ Resource Icons:
 [Compost] https://www.magnific.com/icon/fertilizer_16968415#fromView=search&page=1&position=59&uuid=d54395d8-d568-4bb4-9390-2e18c886aed4
 [Emeralds] https://www.flaticon.com/free-icon/emerald_1949695
 [Cinnamon] https://www.flaticon.com/free-icon/cinnamon_18128074
-
+[Space Squid] https://www.flaticon.com/free-icon/squid_6192731
 
 
 Resources from the base game:
