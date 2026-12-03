@@ -382,11 +382,205 @@
 	
 	
 	
-	
-	
-	
-	
 		{
+        "name": "Religious Architecture", //Original Name was: Religious Architectural Projects
+        "era": "Early Post-Shift Era",
+        "priorities": {
+            "Neutral": 5,
+        //     "Cultural": 5,
+        //    "Diplomatic": 5,
+            "Domination": 5,
+        //    "Scientific": 5
+        },
+        "uniques": [
+					"[+3 Faith] [in capital]", 	
+					"[-50]% weight to this choice for AI decisions <before discovering [Altars]>",
+        ],
+        "policies": [
+            {
+                "name": "Initital Sanctity Project", //Simple Monuments
+                "uniques": [
+							"[+1 Faith] from [Planetary Sanctity] tiles [in all cities]"
+                ],
+                "row": 1,
+                "column": 1
+            },
+			{
+                "name": "Greater Temples",
+                "uniques": ["[+1 Faith, +1 Happiness] from every [Temple]",	"[-100]% weight to this choice for AI decisions <before discovering [Religious Specialists]>"],
+                "row": 1,
+                "column": 3
+            },
+            {
+                "name": "Productive Altars", //Majestic Towers
+                "uniques": [ "[+1 Production] from [Altars] [in all cities]"],
+                "row": 1,
+                "column": 5
+            },
+            {
+                "name": "Advanced Sanctity Project",
+                "uniques": [
+					"[+1 Food] from [Space Sanctity] tiles [in all cities]"
+				],
+				"requires": ["Initital Sanctity Project",],
+                "row": 2,
+                "column": 1
+            },
+            {
+                "name": "Greater Srines",
+                "uniques": ["[+1 Faith] from every [Shrine]",],
+                "requires": ["Initital Sanctity Project", "Greater Temples", "Productive Altars"],
+                "row": 2,
+                "column": 3
+            },
+            {
+                "name": "Cultural Altars",
+                "uniques": ["[+10]% [Culture] from every [Altar]"], //spesifically for the Altar building rather than all buildings with the Altars unique 
+                "requires": ["Productive Altars",],
+                "row": 2,
+                "column": 5
+            },
+
+            {
+                "name": "Holy Meals",
+                "uniques": ["[+1 Food] from [Farm] tiles [in all cities]",	
+							"[+1 Food] from [Space Farm] tiles [in all cities]",
+							],
+                "requires": ["Advanced Sanctity Project",],
+                "row": 3,
+                "column": 1
+            },
+            {
+                "name": "Greater Altars",
+                "uniques": ["[+1 Faith] from every [Altars]",],
+                "requires": ["Greater Srines",],
+                "row": 3,
+                "column": 3
+            },			
+            {
+                "name": "Altar Manifestations",
+                "uniques": [ "[Faith] cost of purchasing items in cities [-20]%", ],
+                "requires": ["Cultural Altars",],
+                "row": 3,
+                "column": 5
+            },			
+			
+            {
+                "name": "Religious Architectural Projects Complete",
+                "uniques": [
+					"[+10 Faith] [in capital]", 
+                    "Get the leader title of [Faithul Archtect [leaderName]]" //the leader title will be renamed if the policy title gets renamed
+                ]
+            }
+        ]
+    },
+	
+	
+	{
+        "name": "Trade",
+        "era": "Middle Post-Shift Era",
+        "priorities": {
+            "Neutral": 5,
+        //     "Cultural": 5,
+        //    "Diplomatic": 10,
+            "Domination": 5,
+        //    "Scientific": 5
+        },
+        "uniques": [
+					"[+2 Gold] from [Space Trading post] tiles [in all cities]",
+					"[-10]% weight to this choice for AI decisions <when number of [Remaining [City-State] Civilizations] is less than [3]>",				
+        ],
+        "policies": [
+            {
+                "name": "Business Collages",
+                "uniques": ["[+20]% weight to this choice for AI decisions"],
+                "row": 1,
+                "column": 1
+            },
+			{
+                "name": "Ecenomic Education",
+                "uniques": ["[+30]% weight to this choice for AI decisions"
+							"[+1 Gold] [in all cities]",
+							"[+1 Gold] from [Educational Institution] [in all cities]"
+				],
+                "row": 1,
+                "column": 3
+            },
+            {
+                "name": "Space Merchants",
+                "uniques": ["Free [Space Merchant] appears"
+							"May buy [Great Merchant] units for [1000] [Faith] [in all cities in which the majority religion is a major religion] at an increasing price ([100]) <starting from the [Industrial era]>",],
+                "row": 1,
+                "column": 5
+            },
+            {
+                "name": "Business Mindset",
+                "uniques": ["[+25]% weight to this choice for AI decisions"
+					"[+1 Gold] from every specialist [in all cities]"
+				],
+				"requires": ["Business Collages","Ecenomic Education"],
+                "row": 2,
+                "column": 1
+            },
+            {
+                "name": "Market Liberalization",
+                "uniques": ["[+50]% weight to this choice for AI decisions"
+							"[+1 Gold, +1 Production] [in all cities]",
+							"[+1 Gold] from [Space Trading post] tiles [in all cities]"],
+                "requires": ["Ecenomic Education",],
+                "row": 2,
+                "column": 3
+            },
+            {
+                "name": "Diplomatic Traders",
+                "uniques": ["[-10]% City-State Influence degradation"
+							//ai weight
+							"[-100]% weight to this choice for AI decisions <when number of [Remaining [City-State] Civilizations] is less than [1]>"
+							"[-50]% weight to this choice for AI decisions <when number of [Remaining [City-State] Civilizations] is less than [3]>"],
+                "requires": ["Space Merchants",],
+                "row": 2,
+                "column": 5
+            },
+
+            {
+                "name": "Computerized Traders",
+                "uniques": ["[+1 Science, +1 Gold] from [Computers] [in all cities]",],
+                "requires": ["Business Mindset",],
+                "row": 3,
+                "column": 1
+            },
+            {
+                "name": "Deregulation",
+                "uniques": ["[+1 Production, +1 Food] from [Farming] [in all cities]",
+							"[+1 Production, +1 Science, +1 Gold] from [Industry] [in all cities]",
+							"[+100]% weight to this choice for AI decisions",],
+                "requires": ["Business Mindset","Market Liberalization",],
+                "row": 3,
+                "column": 3
+            },			
+            {
+                "name": "Great Merchants",
+                "uniques": ["Free [Space Merchant] appears",
+							"Free [Great Merchant] appears",
+							"May buy [Great Merchant] units for [1000] [Faith] [in all cities in which the majority religion is a major religion] at an increasing price ([500]) <starting from the [Industrial era]>",],
+                "requires": ["Diplomatic Traders",],
+                "row": 3,
+                "column": 5
+            },			
+			
+            {
+                "name": "Trade Complete",
+                "uniques": [
+					"[-10]% weight to this choice for AI decisions <when number of [Remaining [City-State] Civilizations] is less than [3]>"
+					//Boosts
+					"Resting point for Influence with City-States is increased by [5]"
+                    "Get the leader title of [Trader [leaderName]]"
+                ]
+            }
+        ]
+    },
+	
+	{
         "name": "Civic Maintenance",
         "era": "Late Post-Shift Era",
         "priorities": {

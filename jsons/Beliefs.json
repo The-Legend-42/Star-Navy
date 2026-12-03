@@ -189,6 +189,11 @@
         "uniques": ["[+2 Faith, -1 Production] [in cities following this religion]",
 					"[-20]% weight to this choice for AI decisions",]
     },
+    {
+        "name": "Witty Worshipers",
+        "type": "Follower",
+        "uniques": ["[+1 Science, +1 Culture] per [10] population [in cities following this religion]"]
+    }
 ///////////////////////////////////////// Founder beliefs //////////////////////////////////////////
 
     {

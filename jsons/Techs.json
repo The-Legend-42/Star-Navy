@@ -1293,7 +1293,7 @@
 		"wonderCost": 700,
 		"techs": [
 			{
-				"name": "Psychics arts",
+				"name": "Psychics Arts",
 				"row": 1,
 				"prerequisites": ["The Second clue"],				
 	            "uniques": ["Only available <after discovering [The Great Shift]>"],		
@@ -1333,7 +1333,7 @@
 			{
 				"name": "Psychic reactive Tecnology",
 				"row": 1,
-				"prerequisites": ["Psychics arts"],				
+				"prerequisites": ["Psychics Arts"],				
 	            "uniques": ["[+3 Faith] [in capital]", "Only available <after discovering [The Great Shift]>"],		
 				"quote": "'Technology that reacts to our holy phychics. What better proof could their be?' - Holy One"
 			},
@@ -1713,7 +1713,7 @@
 				"name": "The Logiastrix",
 				"row": 4,
 				"prerequisites": ["Ring Architecture"],
-				"quote": "'Those Gas Giants have rings full of useful material and great realastate. Its time we start to use it.' - Engineer"
+				"quote": "'The Logiastrix logic and logistics and a little something else ha ha ha.' - Space Bozo"
 			},
 			{
 				"name": "Little Dreadnoughts",

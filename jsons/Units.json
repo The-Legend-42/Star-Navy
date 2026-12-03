@@ -2309,9 +2309,11 @@
 				//production
 				"Consumes [3] [Iron]", "Requires at least [8] population", "Can upgrade to [Little Dreadnought]"
 				//combat
-				"[+40]% Strength <vs cities>", "[33]% chance to intercept air attacks", "Can move after attacking",
+				"[+40]% Strength <vs cities>", "[33]% chance to intercept air attacks", "Can move after attacking", 
 				//Warp
 				"May Paradrop to [Exit Portal] tiles up to [6] tiles away <before discovering [Warpable Battleships]>",
+				//Other
+				"Bio-Ship",
 				],
 		"promotions": ["Void Native",],
 		"attackSound": "shot"
@@ -2805,6 +2807,7 @@
 		"movement": 2,
 		"religiousStrength": 1000
 	},
+		//Holy Emissaries
 	{
 		"name": "Holy Emissary",
 		"unitType": "Civilian",
@@ -2816,7 +2819,42 @@
 		"movement": 4,
 		"religiousStrength": 1000
 	},
-	//Holy Emissaries
+
+
+
+	///	Gold ///
+	{
+		"name": "Space Merchant",
+		"unitType": "Civilian",
+		"uniques": [
+			"Unbuildable",  "Only available <after adopting [Space Merchants]>",
+			"Can undertake a trade mission with City-State, giving a large sum of gold and [30] Influence",
+            "Can instantly construct a [Space Trading post] improvement <by consuming this unit>",
+        //    "Is part of Great Person group [Great Person]",
+        //    "[This Unit] gets a name from the [Merchant] group",
+        //    "Can Spread Religion <for [4] movement> <[2] times> <after which this unit is consumed>",
+        //	  "May enter foreign tiles without open borders, but loses [250] religious strength each turn it ends there",
+		//	  "Can be purchased with [Faith] [in all cities in which the majority religion is a major religion] <after discovering [Holy Emissaries]>",
+		//	  "[-1] Sight", "Unbuildable", "Religious Unit", "Only available <when religion is enabled>" "<after adopting [Merchants]>",
+		],
+		"movement": 4,
+	},
+	{
+		"name": "Great Merchant",
+		"unitType": "Civilian",
+		"uniques": [
+			"Only available <after adopting [Great Merchants]>",
+			"Can undertake a trade mission with City-State, giving a large sum of gold and [60] Influence",
+            "Can instantly construct a [Space Trading post] improvement <by consuming this unit>",
+            "Is part of Great Person group [Great Person]",
+        //    "[This Unit] gets a name from the [Merchant] group",
+			"Great Person - [Gold]", "Unbuildable", "Uncapturable"],
+		"movement": 4
+	},
+	
+	
+	
+	
 	
 	
 	

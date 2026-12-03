@@ -214,7 +214,7 @@
 					//Hermates
 					"[+1 Production] [in all cities] <when at war>",
 					"[+3 Food] [in capital] <when not at war>",
-					"Humans",
+					"Terreviks",
 					],
 		"cities": ["Trevvik Nor", "Terrevon", "Gar Tervo", "Gur Harnar", "Trezikas", "Tonhas", "Ta'Hatta", "Gar Nevos", "Trevvik Kusc", "Yal Hatta", "Gar Ovter", "Gur Garrnon",]
 	},	
@@ -440,8 +440,11 @@
 					],
 		"cities": ["The Heart", "True Brain", "Nomadic Eye", "Chest Garden", "Tendril Town", "Pinzer Hive", "Dark Maw", "Humble Claw", "Long Leg", "Bright Eye",
 					"Blue Wings", "Finger Hope", "Grey Gills", "Hairless City", "Petal Park", "Red Leg", "White Blood", "Abhorrent Abdomen", "Peaceful Hand",
-					"Mighty Claw", "Knife Fang", "Brown Fur", "Second Brain", "Second Eye", "Second Heart", "Yellow Leg", "Pretty Tentacle", "Black Leaf", "Crazy Eye"],
-	},
+					"Mighty Claw", "Knife Fang", "Brown Fur", "Second Brain", "Second Eye", "Second Heart", "Yellow Leg", "Pretty Tentacle", "Black Leaf", "Crazy Eye",
+					"Fruitful Spore", "The Zloot", "Green Ear", "Big Fang", "Little Fang", "Sharp Tail", "Fat Gut", "Honorable Whisker", "Yellow Beak", "Blue Tail",
+					"Green Sprout", "Sea Eye", "Costal Nose", "Skipper Leg", "Water Eye", "Square Knee", "Big Face", "Third Heart", "Forgotten Wing", "Third Brain",
+						],
+					},
 
 	
 	/*

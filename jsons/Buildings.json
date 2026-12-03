@@ -42,7 +42,7 @@
 		"food": 1,
 		"gold": 1,
 		"requiredTech": "Water Conversion",
-		"uniques": [
+		"uniques": ["Farming"
 					"[+1 Food] from [Freezing] tiles [in this city]", "Must have an owned [Freezing] within [3] tiles",			
 					],
 	},
@@ -85,7 +85,8 @@
 		"cost": 400,
 		"production": 4,
 		"maintenance": 2,
-		"uniques": ["[+10]% Production when constructing [All] buildings [in this city]"],
+		"uniques": ["Industry",
+					"[+10]% Production when constructing [All] buildings [in this city]"],
 		"requiredTech": "Iron Recycling",
 	},	
 	{ 
@@ -183,7 +184,7 @@
 		"production": 1,
 		"gold": 1,
 		"requiredTech": "Space Travel",
-		"uniques": [
+		"uniques": ["Computers",
 					//Gold
 					"[+1 Gold] [in this city] <after discovering [Basic Warships]>"
 					"[+1 Gold] [in this city] <after discovering [Laser Mining]>"
@@ -201,7 +202,7 @@
 		"gold": 3,
 		"requiredTech": "Ultra Servers",
 		"requiredBuilding": "Servers",
-		"uniques": [
+		"uniques": ["Computers",
 					//population based buffs
 					"[+1 Science] per [5] population [in this city]"
 					"[+1 Culture] per [5] population [in this city]"
@@ -217,6 +218,7 @@
 		"cost": 35,
 		"food": 2,
 		"requiredTech": "Space Travel",
+		"uniques": ["Farming",]	
 	},
 	{ 
 		"name": "Flower Garden",
@@ -246,13 +248,14 @@
 		"science": 2,
 		"production": 1,
 		"requiredTech": "Photonic Computing",
+		"uniques": ["Computers",]	
 	},
-	{ 
+	{
 		"name": "Asteroid Processing Plant",
 		"cost": 120,
 		"production": 3,
 		"gold": 2,
-		"uniques": ["Destroyed when the city is captured","Must have an owned [Asteroid Mine] within [3] tiles"],
+		"uniques": ["Destroyed when the city is captured","Must have an owned [Asteroid Mine] within [3] tiles", "Industry",],
 		"requiredTech": "Asteroid Processing",
 	},	
 	{ 
@@ -281,7 +284,7 @@
 		"name": "Bulk Fuel Tank",
 		"production": 1,
 		"gold": 1,
-		"uniques": ["Destroyed when the city is captured"],
+		"uniques": ["Industry",	 "Destroyed when the city is captured"],
 		"requiredTech": "Bulk Fuel Tanks",
 	},	
 	{ 
@@ -297,14 +300,16 @@
 	{ 
 		"name": "Enlarged Greenhouse",
 		"food": 3,
+		"uniques": ["Farming"],
 		"requiredBuilding": "Greenhouse",
 		"requiredTech": "Expanded Farming",
 	},
-	{ 
+	{
 		"name": "Advanced Greenhouse",
 		"food": 2,
 		"gold": 1,
 		"science": 1,
+		"uniques": ["Farming"],
 		"requiredBuilding": "Greenhouse",
 		"requiredTech": "Expanded Farming",
 	},
@@ -314,7 +319,7 @@
 		"cost": 240,
 		"food": 2,
 		"requiredResource": "Iron", //Temporay
-		"uniques": [
+		"uniques": ["Farming",
 					//Limits
 					//"Must have an owned [Desert Planet] within [3] tiles"
 					"Must have an owned [Farm] within [3] tiles",
@@ -400,9 +405,25 @@
 		"uniques": [
 					"[+1 Science] per [7] population [in this city]"
 					"Cost increases by [7] per owned city",
+					"Educational Institution"
 					],
 		"requiredBuilding": "Laboratory",
 		"requiredTech": "Scientific Specialists",
+	},
+	{ 
+		"name": "Business Collage",
+		"specialistSlots": {"Professor": 1, "Economist": 2, "Trader": 2, "Mathematician": 1},
+		"percentStatBonus": {"gold": 15},
+		"gold": 3,
+		"culture": 1,
+		"science": 1,
+		"uniques": ["Only available <after adopting [Business Collages]>"
+					"Destroyed when the city is captured",
+					"[+1 Golds] per [10] population [in this city]",
+					"Cost increases by [10] per owned city",
+					"Educational Institution"
+					],
+		"requiredBuilding": "Local Collage",
 	},
 	{ 
 		"name": "Engineering Collage",
@@ -411,10 +432,11 @@
 		"production": 3,
 		"culture": 1,
 		"maintenance": 2,
-		"uniques": [
+		"uniques": ["Industry",
 					"Destroyed when the city is captured",
 					"[+1 Production] per [10] population [in this city]",
 					"Cost increases by [10] per owned city",
+					"Educational Institution"
 					],
 		"requiredBuilding": "Photonic Computer",
 		"requiredTech": "Engineering Specialists",
@@ -450,7 +472,7 @@
 		"production": 5,
 		"maintenance": 3,
 		"requiredResource": "Silicon",
-		"uniques": [
+		"uniques": ["Industry",
 					"Destroyed when the city is captured"
 					"[+1 Production] [in this city] <after discovering [Drone Production]>"							
 					"[+25]% Production when constructing [Patrol Ship] units [in this city]",
@@ -463,7 +485,7 @@
 		"production": 4,
 		"science": 1,
 		"requiredResource": "Helium 3"
-		"uniques": [
+		"uniques": ["Industry",
 					"Destroyed when the city is captured"
 					"[+1 Production] from [Helium 3] tiles [in this city]",
 					],
@@ -521,8 +543,11 @@
 		"food": 2,	
 		"science": 1,
 		"requiredTech": "Seaweed Farms",
-		"uniques": ["Must be on [Water-World]"], //Temporay  
-		//Aquatic
+		"uniques": ["Farming",
+					"Must be on [Water-World]" //Temporay  
+					//Aquatic			
+					], 
+
 	},	
 	{ 
 		"name": "Regular Bank",
@@ -547,7 +572,7 @@
 		"name": "Iron Recycler",
 		"production": 2,
 		"maintenance": 1,
-		"uniques": [
+		"uniques": ["Industry",
 					"Destroyed when the city is captured"
 					"Must have an owned [Iron] within [5] tiles"
 					"Provides [1] [Iron]"
@@ -561,7 +586,7 @@
 		"production": 4,
 		"happiness":  1,
 		"maintenance": 2,
-		"uniques": [
+		"uniques": ["Industry",
 					"Destroyed when the city is captured"
 					"Limited to [5] per Civilization"
 					"Provides [2] [Iron]"
@@ -576,7 +601,7 @@
 		"production": 6,
 		"happiness":  2,
 		"maintenance": 3,
-		"uniques": [
+		"uniques": ["Industry",
 					"Destroyed when the city is captured"
 					"Only available <if [Iron Recycler] is constructed in all [non-[Puppeted]] cities>", 
 					"Cost increases by [15] per owned city"
@@ -594,7 +619,7 @@
 		"culture": 2,
 		"happiness":  2,
 		"maintenance": 2,
-		"uniques": [
+		"uniques": ["Educational Institution"
 					"Cost increases by [10] per owned city",
 					"Only available <when not at war> <in cities with at least [2] [Professor]> <while the empire is happy>" //High restrictions
 					],
@@ -607,15 +632,17 @@
 		"food": 2,	
 		"gold": 2,
 		"science": 1,
+		"uniques": ["Farming"],
 		"requiredBuilding": "Advanced Greenhouse",
 		"requiredTech": "Ecological Greenhouses",
-	},	
+	},
 	{ 
 		"name": "Farming Complex",
 		"specialistSlots": {"Farmer": 2, "Agronomist": 1,},
 		"cost": 300,
 		"food": 8,	
 		"maintenance": 2,
+		"uniques": ["Farming"],
 		"requiredTech": "Food Specialists",
 	},	
 	{ 
@@ -698,13 +725,14 @@
 		"percentStatBonus": {"production": 15},
 		"production": 6,
 		"maintenance": 3,
+		"uniques": ["Industry"],
 		"requiredTech": "3D printing factories",
 	},		
-	{ 
+	{
 		"name": "Iron Warehouses",
 		"production": 2,
 		"requiredNearbyImprovedResources": ["Iron",],
-		"uniques": [
+		"uniques": ["Industry",
 					"Destroyed when the city is captured"
 					"Provides [1] [Iron]"
 					"[+1 Production] from [Iron] tiles [in this city]",
@@ -713,11 +741,11 @@
 					],
 		"requiredTech": "Iron Warehouses",
 	},	
-	{ 
+	{  			  		
 		"name": "Silicon Warehouses",
 		"production": 2,
 		"requiredNearbyImprovedResources": ["Silicon",],
-		"uniques": [
+		"uniques": [ "Industry",
 					"Destroyed when the city is captured"
 					"Provides [1] [Silicon]"
 					"[+1 Production] from [Silicon] tiles [in this city]",
@@ -730,7 +758,7 @@
 		"happiness": 1,
 		"maintenance": 1,
 		"requiredNearbyImprovedResources": ["Helium 3",],
-		"uniques": [
+		"uniques": [ "Industry",
 					"Destroyed when the city is captured"
 					"Provides [1] [Helium 3]"
 					"[+1 Production] from [Helium 3] tiles [in this city]",
@@ -828,10 +856,11 @@
 		"production": 3,
 		"science": 3,
 		"happiness": 2,
+		"uniques": ["Farming",]
 		"requiredResource": "Compost", //Consumes a Luxary
 		"requiredTech": "Architectural Shift",
 		"requiredBuilding": "Farming Complex",
-	},	
+	},
 	{ 
 		"name": "Iconic Tower",
 		"culture": 4,	
@@ -963,7 +992,9 @@
 		"name": "Psychically enhanced metal production line",
 		"production": 4,
 		"gold": 2,
-		"uniques": ["Destroyed when the city is captured",
+		"uniques": [
+		"Industry",
+		"Destroyed when the city is captured",
 		"[+25]% Production when constructing [Psy-metal] units [in this city]",
 		"[+1 Production] from [Iron] tiles [in this city]",],	
 		"requiredTech": "Psychically enhanced metal",
@@ -974,7 +1005,9 @@
 		"food": 4,		
 		"gold": 2,
 		"production": 1,		
-		"uniques": ["Destroyed when the city is captured"],	
+		"uniques": ["Farming", "Industry",
+					"Destroyed when the city is captured"
+					],	
 		"requiredTech": "Robotic Farms",
 	},	
 	{
@@ -1002,7 +1035,8 @@
 		"production": 3,
 		"science": 1,
 		"maintenance": 1,
-		"uniques": ["Destroyed when the city is captured",
+		"uniques": ["Industry",
+					"Destroyed when the city is captured",
 					"Limited to [4] per Civilization",
 					"Provides [3] [Helium 3]",
 					"Provides [1] [Methane]",
@@ -1026,7 +1060,8 @@
 		"production": 2,
 		"science": 2,		
 		"gold": 1,	
-		"uniques": ["Provides [1] [Compost]", "Destroyed when the city is captured", ],	
+		"uniques": ["Farming", "Industry",
+					"Provides [1] [Compost]", "Destroyed when the city is captured", ],	
 		"requiredTech": "Cosmic Composters",
 	},	
 	{
@@ -1062,7 +1097,7 @@
 		"name": "Ring Extractor",
 		"production": 4,
 		"gold": 4,	
-		"uniques": [
+		"uniques": ["Industry",
 					"Must have an owned [Ring] within [3] tiles",
 					"[+2 Production] from [Ring] tiles [in this city]",
 					],
@@ -1074,7 +1109,7 @@
 		"gold": 2,
 		"production": 1,
 		"culture": 1,		
-		"uniques": [
+		"uniques": ["Farming",
 					"Must have an owned [Ring] within [3] tiles",
 					"[+2 Food] from [Ring] tiles [in this city]",
 					],
@@ -1108,11 +1143,12 @@
 		"gold": 2,
 		"production": 1,
 		"science": 1,
+		"uniques": ["Farming",],
 		"requiredResource": "Compost", //Consumes a Luxary
 		"requiredTech": "Multifarms",
 		"requiredBuilding": "Super Farm",
 	},					
-	{
+	{	
 		"name": "Psychic Consolidation Center",
 		"specialistSlots": {"Psychic Consolidator": 1,},	
 		"science": 2,
@@ -1145,10 +1181,12 @@
 	{ 
 		"name": "Psychic food preservation plant",
 		"science": 2,
-		"uniques": ["[10]% Food is carried over after population increases [in this city]", "Costs [125] [Consolidated Psychic Energy]"],
+		"uniques": ["Industry",
+					"[10]% Food is carried over after population increases [in this city]", 
+					"Costs [125] [Consolidated Psychic Energy]"],
 		"requiredTech": "Psychically preserved food",
 	},						
-	{ 
+	{  
 		"name": "Foodatorium",
 		"specialistSlots": {"Agronomist": 1, "Ecologist": 1, "Scientist": 1},
 		"percentStatBonus": {"food": 15,},
@@ -1226,7 +1264,7 @@
 		"name": "Ethelianator",
 		"production": 3,
 		"isNationalWonder": true,
-		"uniques": ["Provides [3] [Ethelium]"],
+		"uniques": ["Industry", "Provides [3] [Ethelium]"],
 		"requiredTech": "Artificial Ethelium",
 	},
 	{ 
@@ -1249,6 +1287,7 @@
 		"science": 4,
 		"happiness": 4,
 		"isNationalWonder": true,
+		"uniques": ["Farming",],
 		"requiredResource": "Compost", //Consumes a Luxary
 		//"Only available <if [Super Farm] is constructed in all [non-[Puppeted]] cities>", "Cost increases by [30] per owned city"/
 		"requiredTech": "Architectural Shift",
@@ -1276,7 +1315,7 @@
 		"uniques": ["Only available <in cities without a [Psychic worship hall]>",
 					"Only available <when religion is enabled>", "Cost increases by [30] per owned city",
 					"Provides [1] [Consolidated Psychic Energy] <after discovering [Discovering Consolidated Psychic Energy]>",],
-		"requiredTech": "Psychics arts"
+		"requiredTech": "Psychics Arts"
 	},
 	{
 		"name": "Psychic worship hall",
@@ -1287,7 +1326,7 @@
 					"Cost increases by [30] per owned city",
 					"Provides [1] [Consolidated Psychic Energy] <after discovering [Discovering Consolidated Psychic Energy]>",
 					],
-		"requiredTech": "Psychics arts"
+		"requiredTech": "Psychics Arts"
 	},
 	{
 		"name": "Psychic Temple",
@@ -1306,7 +1345,8 @@
 		"science": 3,		
 		"maintenance": 2,
 		"isNationalWonder": true,
-		"uniques": ["Particle Accelerator"
+		"uniques": ["Industry",
+					"Particle Accelerator"
 					"Provides [6] [Iron]"
 					"Provides [3] [Silicon]"
 					"Provides [3] [Uranium]"
@@ -1394,7 +1434,7 @@
 	{ 
 		"name": "Ethelium Reintegrator", 
 		"isWonder": true,
-		"uniques": ["Provides [1] [Ethelium]"],
+		"uniques": ["Industry", "Provides [1] [Ethelium]"],
 		"requiredTech": "Artificial Ethelium",
 	},
 	{ 
@@ -1416,7 +1456,7 @@
 		"science": 1,
 		"maintenance": 4,
 		"isWonder": true,
-		"uniques": [
+		"uniques": ["Industry",
 				//Perminant Rewards
 				"New [Artillery] units start with [15] XP [in this city]"
 				"[+10]% Production when constructing [Artillery] units [in this city]",
@@ -1457,7 +1497,8 @@
 		"science": 10,
 		"maintenance": 10,
 		"isWonder": true,
-		"uniques": ["Cost increases by [50] per owned city"
+		"uniques": ["Computers",
+					"Cost increases by [50] per owned city"
 					"[+1 Science] from [Void] tiles [in all cities]",],
 		"requiredTech": "The Supreme Data Matrix"
 	},
