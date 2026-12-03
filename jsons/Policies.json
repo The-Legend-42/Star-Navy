@@ -466,7 +466,7 @@
             },			
 			
             {
-                "name": "Religious Architectural Projects Complete",
+                "name": "Religious Architecture Complete",
                 "uniques": [
 					"[+10 Faith] [in capital]", 
                     "Get the leader title of [Faithul Archtect [leaderName]]" //the leader title will be renamed if the policy title gets renamed
