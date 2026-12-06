@@ -6,7 +6,7 @@
 		"production": 1,
 		"turnsToBuild": 7,
 		"techRequired": "Asteroid Mining",
-		"uniques": ["Void Improvement"
+		"uniques": ["Void Improvement", "Mines"
 					"Pillaging this improvement yields approximately [+20 Gold]"],
 		"shortcutKey": "M"
 	},
@@ -17,7 +17,7 @@
 		"production": 2,
 		"turnsToBuild": 7,
 		"techRequired": "Planetary Minning",
-		"uniques": ["Planetoid Improvement",
+		"uniques": ["Planetoid Improvement", "Mines"
 					"Pillaging this improvement yields approximately [+20 Gold]"],
 		"shortcutKey": "M"
 	},
@@ -54,7 +54,7 @@
 		"production": 1,
 		"turnsToBuild": 14,
 		"techRequired": "Advanced Water Works",
-		"uniques": [
+		"uniques": ["Mines",
 					"Aquatic Improvement",
 					"Planetoid Improvement",
 					"Pillaging this improvement yields approximately [+35 Gold]",
@@ -69,7 +69,7 @@
 		"production": 1,
 		"turnsToBuild": 14,
 		"techRequired": "Advanced Water Works",
-		"uniques": [
+		"uniques": ["Mines"
 					"Aquatic Improvement",
 					"Planetoid Improvement",
 					"Pillaging this improvement yields approximately [+35 Gold]",

@@ -349,7 +349,7 @@
 		"name": "Escape Engines",
 		"uniques": ["Can move after attacking", "[-50]% weight to this choice for AI decisions"],
 		"prerequisites": ["Artillery Engines"],
-		"unitTypes": ["Space Artillery","Space Laser","Plasma Launcher"],
+		"unitTypes": ["Space Artillery","Space Laser","Plasma Launcher", "Rocket Ship",],
         "column": 6,
         "row": 3
     },
@@ -405,6 +405,11 @@
 	{
 		"name": "Living Ship",
 		"uniques": [ "May heal outside of friendly territory", "All healing effects doubled", "Bio-Ship"],
+    },
+
+	{
+		"name": "Targeted Assault", //may rename
+		"uniques": ["[+100]% Strength <if it hasn't used other actions yet>"],
     },	
 	
 

@@ -302,9 +302,10 @@
 		"tradeRequest": "I think our offer will bennefit us  both.",
 		"innerColor": [172,172,172],
 		"outerColor": [245,236,196],
-		"uniqueName": "???"
+		"uniqueName": "Mastery of Finance"
 		"uniques": [
-					"[+10 Gold] [In capital]" //temporary and will be changed
+					"[+10 Gold] [In capital] <before the [Improvement Era]>"
+					"[+5 Gold] [in all cities] <starting from the [Improvement Era]>"
 					]			
 		"cities": [	"Starpost A", "Starpost B", "Starpost C", "Starpost D", "Starpost E", "Starpost F", "Starpost G", "Starpost H",
 					"Starpost I", "Starpost J", "Starpost K", "Starpost L", "Starpost M", "Starpost N", "Starpost O", "Starpost P",

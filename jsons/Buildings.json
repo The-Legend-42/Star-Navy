@@ -419,7 +419,7 @@
 		"science": 1,
 		"uniques": ["Only available <after adopting [Business Collages]>"
 					"Destroyed when the city is captured",
-					"[+1 Golds] per [10] population [in this city]",
+					"[+1 Gold] per [10] population [in this city]",
 					"Cost increases by [10] per owned city",
 					"Educational Institution"
 					],
@@ -1617,7 +1617,17 @@
 					]
 		"requiredTech": "The Monmoro",
 	},	
-
+	{ 
+		"name": "Unknowable Obelisk",
+		"faith": 6,
+		"culture": 4,
+		"happiness": 2,
+		"isWonder": true,
+		"uniques": ["Only available <when religion is enabled> <in cities following our religion>",
+					"Gain a free [Follower] belief"
+					]
+		"requiredTech": "The Unknowable Obelisk",
+	},
 
 
 	

@@ -459,7 +459,7 @@
 				"quote": "'The birth of Diplomacy starts with a recognition and a humble embassy' - Diplomat & Spymaster Twins"
 			},
 			{
-			//New Resorce
+			//New Resource
 				"name": "Nuclear Electric Propulsion",
 				"row": 8,
 				"prerequisites": ["Introductory Starforts", "Reusable Workships"],	
@@ -1939,6 +1939,71 @@
 			},
 		] 
 	},	
+	{
+		"columnNumber": 38,
+		"era": "Improvement Era",
+		"techCost": 3300,
+		"buildingCost": 650,
+		"wonderCost": 1300,
+		"techs": [
+
+			{
+				"name": "Gas Giant Colonization",
+				"row": 4,
+				"uniques": [
+							"[+1 Production] from [Gas Giant] tiles [in all cities]",
+							"[+1 Science] from [Frost Giant] tiles [in all cities]",
+							],		
+				"prerequisites": ["The Monmoro","Grand Carriers",],
+				"quote": "'Gas Giants, Ice Giants, Fat Giants...' - Space Bozo"
+			},
+			{
+				"name": "Bigger Mining Facilities",
+				"row": 5,
+				"uniques": ["[+1 Production] from [Mines] tiles [in all cities]",],		
+				"prerequisites": ["Increased Starfighter Speed",],
+				"quote": "'Bigger mines produce more things... It really is that simple.' - Engineer"
+			},
+			{
+				"name": "Efficient Resource Usage"
+				"row": 6,
+				"uniques": ["[+1 Production] from every [Strategic resource]"],			
+				"prerequisites": ["Expanded Dronefighter Swarms", "Trade Paths",], 
+				"quote": "'Lets be more efficient with how we use our resources' - Spaceman"
+			},
+		] 
+	},	
+	{
+		"columnNumber": 39,
+		"era": "Improvement Era",
+		"techCost": 3600,
+		"buildingCost": 660,
+		"wonderCost": 1320,
+		"techs": [
+
+			{
+				"name": "The Unknowable Obelisk",
+				"row": 4,
+				"uniques": ["[+1 Faith] [in capital]"],		
+				"prerequisites": ["Gas Giant Colonization",],
+				"quote": "'This must remain unknowable to all.' - Holy One"
+			},
+			{
+				"name": "Improved Torpedo Destroyers",
+				"row": 5,
+				"prerequisites": ["Bigger Mining Facilities",],
+				"quote": "'kABOOOMMS! I SAY! YES kABOOOMMS!!!!' - Space Bozo"
+			},
+			{
+				"name": "Appealing Fortifications"
+				"row": 6,
+				"uniques": ["[+1 Culture] from every [Space Fort]"],			
+				"prerequisites": ["Efficient Resource Usage",], 
+				"quote": "'We made our fortifications appealing to the eye' - Spaceman"
+			},
+		] 
+	},		
+	
 ]
 
 //News

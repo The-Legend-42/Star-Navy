@@ -1778,6 +1778,8 @@
 		"cost": 238,
 		"requiredResource": "Silicon",
 		"requiredTech": "Dreadnought Era Escorts",
+		"obsoleteTech": "Improved Torpedo Destroyers",
+		"upgradesTo": "Improved Torpedo Destroyer",
 		"uniques": [//Limits
 					"Requires at least [3] population", 
 					//Combat
@@ -1790,6 +1792,31 @@
 					"May Paradrop to [City center] tiles up to [15] tiles away <after discovering [Central Warp Matrix]>",
 					"Can carry [1] [Torpedo] units",
 					"[1] free [Simple Heavy Torpedo] units appear",
+					],
+		"attackSound": "shot"
+
+	},
+	{
+		"name": "Improved Torpedo Destroyer",
+		"unitType": "Destroyer",
+		"movement": 5,
+		"strength": 130,
+		"interceptRange": 1,
+		"cost": 242,
+		"requiredResource": "Silicon",
+		"requiredTech": "Improved Torpedo Destroyers",
+		"uniques": [//Limits
+					"Requires at least [3] population", 
+					//Combat
+					"[+25]% Strength <vs cities>", 
+					"[42]% chance to intercept air attacks",
+					"[+50]% Strength <vs [Smallcraft] units>",
+					//Other
+					"May Paradrop to [Exit Portal] tiles up to [14] tiles away <before discovering [Central Warp Matrix]>",
+					"May Paradrop to [Exit Portal] tiles up to [15] tiles away <after discovering [Central Warp Matrix]>",
+					"May Paradrop to [City center] tiles up to [15] tiles away <after discovering [Central Warp Matrix]>",
+					"Can carry [1] [Torpedo] units",
+					"[1] free [Improved Crude Heavy Torpedo] units appear",
 					],
 		"attackSound": "shot"
 
@@ -1940,7 +1967,12 @@
 		"cost": 250,
 		"requiredResource": "Iron",
 		"requiredTech": "Dreadnought Era Warships",
-		"uniques": ["[+25]% Strength <vs cities>", "Requires at least [3] population", 
+		"uniques": [
+					//Upgrades
+					"Can upgrade to [Little Dreadnought]"
+					//General
+					"[+25]% Strength <vs cities>", "Requires at least [3] population", 
+					//Warp
 					"May Paradrop to [Exit Portal] tiles up to [14] tiles away <before discovering [Central Warp Matrix]>",
 					"May Paradrop to [Exit Portal] tiles up to [15] tiles away <after discovering [Central Warp Matrix]>",
 					"May Paradrop to [City center] tiles up to [15] tiles away <after discovering [Central Warp Matrix]>",	
@@ -2119,6 +2151,22 @@
 		"attackSound": "shot"
 	},
 	
+	/*
+	//New line (not added as feture for crossing gas giants currently un implementable)
+	{
+		"name": "Gassious",
+		"unitType": "Heavy Cruiser",
+		"movement": 2,
+		"strength": 190,
+		"cost": 300,
+		"requiredResource": "Silicon",
+		"requiredTech": "Large Scale Plasmatic Propulsion",
+		"obsoleteTech": "Efficient Production Methodology",
+		"uniques": ["[+30]% Strength <vs cities>", "Consumes [3] [Iron]", "Consumes [1] [Silicon]", "Requires at least [6] population"],
+		"promotions": ["Targeted Assault"],	
+		"attackSound": "shot"
+	},
+	*/
 	
 	//Bulkier than a Heavy crusier
 	{ 
@@ -2717,6 +2765,8 @@
 		"range": 4,
 		"cost": 80,
 		"requiredTech": "Crude Missile technology",
+		"obsoleteTech": "Improved Torpedo Destroyers",
+		"upgradesTo": "Improved Crude Heavy Torpedo", 
 		"uniques": [
 					"[+500]% Strength <vs [Battleship] units>",	
 					"[+450]% Strength <vs [Dreadnought] units>",
@@ -2726,7 +2776,24 @@
 					"[-75]% maintenance costs"],
 		"attackSound": "machinegun" //will change
 	},
-	
+	{
+		"name": "Improved Crude Heavy Torpedo",
+		"unitType": "Heavy Torpedo",
+		"movement": 1,
+		"strength": 35,
+		"rangedStrength": 30,
+		"range": 4,
+		"cost": 80,
+		"requiredTech": "Improved Torpedo Destroyers",
+		"uniques": [
+					"[+500]% Strength <vs [Battleship] units>",	
+					"[+450]% Strength <vs [Dreadnought] units>",
+					"[+400]% Strength <vs [Carrier] units>",
+					"[+350]% Strength <vs [Cruiser] units>",
+					"Damage taken from interception reduced by [50]%", 
+					"[-75]% maintenance costs"],
+		"attackSound": "machinegun" //will change
+	},	
 	
 	
 	//IBPM

@@ -167,4 +167,18 @@
         "citySound": "cityAncient",
         "iconRGB": [88, 117, 111]
     }
+	{
+        "name": "Improvement Era",
+        "researchAgreementCost": 575,
+        "startingSettlerCount": 2, 
+        "startingWorkerCount": 0,
+        "startingMilitaryUnitCount": 2,
+        "startingMilitaryUnit": "Hyper Bludgeoner",
+        "settlerPopulation": 2,
+        "baseUnitBuyCost": 660,
+        "embarkDefense": 100,
+        "startPercent": 0,
+        "citySound": "cityAncient",
+        "iconRGB": [198, 253, 193]
+    }
 ]
