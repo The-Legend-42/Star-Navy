@@ -1506,6 +1506,22 @@
 		"attackSound": "shot"
 	},
 	{
+		"name": "Long Blood Head",
+		"unitType": "Destroyer",
+        "replaces": "Solar Hardned Iron Head",
+		"uniqueTo": "Biotans",
+		"movement": 2,
+		"strength": 18,
+		"cost": 125,
+		"requiredResource": "Iron",
+		"requiredTech": "Solar Hardned Iron",
+		"obsoleteTech": "Super Iron Heads",
+		"upgradesTo": "Super Iron Head",
+		"uniques": ["[+50]% Strength <vs cities>", "Requires at least [2] population", "Heals [1] damage if it kills a unit"], 
+		"promotions": ["Living Ship"],		
+		"attackSound": "shot"
+	},
+	{
 		"name": "Ermmer Iron Head",
 		"unitType": "Destroyer",
         "replaces": "Solar Hardned Iron Head",
@@ -1532,6 +1548,22 @@
 		"obsoleteTech": "Larger Warships",
 		"upgradesTo": "Simple Light cruiser",
 		"uniques": ["[+55]% Strength <vs cities>", "Requires at least [2] population"],
+		"attackSound": "shot"
+	},
+	{
+		"name": "Super Blood Head",
+		"unitType": "Destroyer",
+        "replaces": "Solar Hardned Iron Head",
+		"uniqueTo": "Biotans",
+		"movement": 3,
+		"strength": 30,
+		"cost": 133,
+		"requiredResource": "Iron",
+		"requiredTech": "Super Iron Heads",
+		"obsoleteTech": "Larger Warships",
+		"upgradesTo": "Simple Light cruiser",
+		"uniques": ["[+55]% Strength <vs cities>", "Requires at least [2] population", "Heals [1] damage if it kills a unit"], 
+		"promotions": ["Living Ship"],		
 		"attackSound": "shot"
 	},
 	//New Line
@@ -1697,6 +1729,23 @@
 					"[+60]% Strength <vs [Smallcraft] units>"],
 		"attackSound": "shot"
 	},	
+	{
+		"name": "Birgian Destroyer",
+		"unitType": "Destroyer",
+        "replaces": "Fast Destroyer",
+		"uniqueTo": "New Dawn Federation",
+		"movement": 6,
+		"strength": 77,
+		"cost": 180,
+		"requiredTech": "Military Shift",
+		"obsoleteTech": "Post-Shift Engines",
+		"upgradesTo": "Advanced Assaulter",
+		"uniques": ["Requires at least [2] population"],
+		"promotions": ["Harasser"],
+		"attackSound": "shot"
+	},	
+	
+	
 	// New Line
 	{
 		"name": "Ethelium Destroyer",
@@ -2302,6 +2351,23 @@
 		"upgradesTo": "Ethelium Powered Railgun Battleship",
 		"uniques": ["[+33]% Strength <vs cities>", "Consumes [5] [Iron]", "Requires at least [10] population"],
 		"promotions": ["Basic Active Defence Systems"],
+		"attackSound": "shot"
+	},
+	{
+		"name": "Birgian Battleship",
+		"unitType": "Destroyer",
+        "replaces": "Ethelium Battleship",
+		"uniqueTo": "New Dawn Federation",
+		"movement": 2,
+        "range": 2,
+		"rangedStrength": 175,
+		"strength": 175,
+		"cost": 425,
+		"requiredTech": "Ethelium Battleships",
+		"obsoleteTech": "Military Shift",
+		"upgradesTo": "Ethelium Powered Railgun Battleship",
+		"uniques": ["[+40]% Strength <vs cities>", "Consumes [3] [Ethelium]", "Requires at least [10] population"],
+		"promotions": ["Extended Volley Range"],
 		"attackSound": "shot"
 	},
 	{ 

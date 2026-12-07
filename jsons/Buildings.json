@@ -157,6 +157,31 @@
 		"uniques": ["Must have an owned [Spice] within [3] tiles", "[+1 Happiness, +1 Food, +1 Gold] from [Spice] tiles [in this city]",],
 		"requiredTech": "Discovering Red Spice",
 	},
+	{ 
+		"name": "Accelerated Planetary Farm",
+		"uniqueTo": "New Dawn Federation",
+		"cost": 240,
+		"food": 4,
+		"uniques": [
+			"Farming", 
+			"Must have an owned [Planet] within [5] tiles",
+			"[5]% Food is carried over after population increases [in this city]", 
+			],
+		"requiredTech": "Fertilizers",
+	},
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -461,7 +461,30 @@
 	
 	
 	
-	
+	{
+		"name": "New Dawn Federation", //Human refugees from the old wars used clones to rapidly rebuild and joined up with a few minor alien powers
+		"adjective": ["New Dawn Federation"],		
+		"leaderName": "Charles Xempis",
+		"preferredVictoryType": "Domination", //will be changed
+
+		"startIntroPart1": "Sample text.",
+		"startIntroPart2": "Sample text.",
+		"declaringWar": "Sample text.",
+		"attacked": "Sample text.",
+		"defeated": "Sample text.",
+		"introduction": "Sample text.",
+		"tradeRequest": "Sample text.",
+		"innerColor": [240,225, 253],
+		"outerColor": [0, 122, 171],
+		"uniqueName": "Hope",
+		"uniques": [
+					"[+3 Culture, +3 Gold, +3 Happiness] [in capital] <when not at war>",
+					//will probably add more minor alien factions here
+					"Humans",  "Clones", "Birgians",
+					],
+		"cities": ["Hopeful Beginnings", "Betterment", "Brigia Prime",
+						],
+					},
 	
 	
 	
