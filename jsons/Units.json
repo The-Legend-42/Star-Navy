@@ -1127,15 +1127,45 @@
 		"attackSound": "shot",
 	},
 	{
+		"name": "Blood Sniffer",
+		"unitType": "Recon",
+        "replaces": "Patrol Ship",
+		"uniqueTo": "Biotans",
+		"movement": 3,
+		"strength": 10,
+		"cost": 70,
+		"requiredTech": "Basic Warships",
+		"obsoleteTech": "Vector Engines",
+		"upgradesTo": "Mobile Patrol Ship",
+		"uniques": ["Can move after attacking", "Patrol Ship", "Heals [1] damage if it kills a unit", "Can upgrade to [Blood Head]"], 
+		"promotions": ["Living Ship"],		
+		"attackSound": "shot"
+	},
+	{
 		"name": "Mobile Patrol Ship",
 		"unitType": "Recon",
-		"movement": 4,
+		"movement": 3,
 		"strength": 10,
 		"cost": 85,
 		"requiredTech": "Vector Engines",
 		"obsoleteTech": "Fast Warships",
 		"upgradesTo": "Fast Patrol Ship",
 		"uniques": ["Can move after attacking", "Patrol Ship"],
+		"attackSound": "shot"
+	},
+	{
+		"name": "Blood Feeler",
+		"unitType": "Recon",
+        "replaces": "Mobile Patrol Ship",
+		"uniqueTo": "Biotans",
+		"movement": 3,	
+		"strength": 12,
+		"cost": 88,
+		"requiredTech": "Vector Engines",
+		"obsoleteTech": "Fast Warships",
+		"upgradesTo": "Fast Patrol Ship",
+		"uniques": ["Can move after attacking", "Patrol Ship", "Heals [1] damage if it kills a unit", "Can upgrade to [Long Blood Head]"], 
+		"promotions": ["Living Ship"],		
 		"attackSound": "shot"
 	},
 	{
@@ -1150,6 +1180,7 @@
 		"uniques": ["Can move after attacking","[1] additional attacks per turn", "Patrol Ship"],
 		"attackSound": "shot"
 	},
+	
 	{
 		"name": "NEP Patrol Ship",
 		"unitType": "Recon",
@@ -1553,7 +1584,7 @@
 	{
 		"name": "Super Blood Head",
 		"unitType": "Destroyer",
-        "replaces": "Solar Hardned Iron Head",
+        "replaces": "Super Iron Head",
 		"uniqueTo": "Biotans",
 		"movement": 3,
 		"strength": 30,
@@ -1561,8 +1592,9 @@
 		"requiredResource": "Iron",
 		"requiredTech": "Super Iron Heads",
 		"obsoleteTech": "Larger Warships",
-		"upgradesTo": "Simple Light cruiser",
-		"uniques": ["[+55]% Strength <vs cities>", "Requires at least [2] population", "Heals [1] damage if it kills a unit"], 
+		"upgradesTo": "Mauler",
+		"uniques": ["[+55]% Strength <vs cities>", "Requires at least [2] population", "Heals [1] damage if it kills a unit", 
+																									"Can upgrade to [Macer]"], 
 		"promotions": ["Living Ship"],		
 		"attackSound": "shot"
 	},
@@ -1577,6 +1609,21 @@
 		"obsoleteTech": "Lightweight Engines",
 		"upgradesTo": "Mobile Macer",
 		"uniques": ["[+45]% Strength <vs cities>", "Requires at least [2] population"],
+		"attackSound": "shot"
+	},
+	{
+		"name": "Mauler",
+		"unitType": "Destroyer",
+        "replaces": "Macer",
+		"uniqueTo": "Biotans",
+		"movement": 3,
+		"strength": 40,
+		"cost": 170,
+		"requiredTech": "Larger Warships",
+		"obsoleteTech": "Lightweight Engines",
+		"upgradesTo": "Mobile Macer",
+		"uniques": ["[+45]% Strength <vs cities>", "Requires at least [2] population", "Heals [1] damage if it kills a unit", "Can upgrade to [King Mauler]"],
+		"promotions": ["Living Ship"],		
 		"attackSound": "shot"
 	},
 	{
@@ -1905,6 +1952,21 @@
 		"attackSound": "shot"
 	},
 	{
+		"name": "King Mauler",
+		"unitType": "Light cruiser",
+        "replaces": "Simple Light cruiser",
+		"uniqueTo": "Biotans",
+		"movement": 3,
+		"strength": 55,
+		"cost": 250,
+		"requiredTech": "Larger Warships",
+		"obsoleteTech": "Heavy Cruisers",
+		"upgradesTo": "Light cruiser",
+		"uniques": ["[+45]% Strength <vs cities>", "Consumes [2] [Iron]", "Requires at least [4] population","Heals [1] damage if it kills a unit",],
+		"promotions": ["Living Ship"],		
+		"attackSound": "shot"
+	},
+	{
 		"name": "Light cruiser",
 		"unitType": "Light cruiser",
 		"movement": 2,
@@ -1963,6 +2025,21 @@
 		"obsoleteTech": "Carrier Era Warships",
 		"upgradesTo": "Ethelium Based Cruiser",	
 		"uniques": ["[+25]% Strength <vs cities>", "Consumes [1] [Iron]", "Requires at least [3] population"],
+		"attackSound": "shot"
+	},
+	{
+		"name": "Iron Smasher",
+		"unitType": "Light cruiser",
+        "replaces": "Ethelium Based Light Cruiser",
+		"uniqueTo": "Ironnotaurs",
+		"movement": 2,
+		"strength": 100,
+		"cost": 222,
+		"requiredTech": "Ethelium Battleships",
+		"obsoleteTech": "Gunnary & Plasma",
+		"upgradesTo": "Ethelium Plasma Cruiser",
+		"uniques": ["[+25]% Strength <vs cities>", "Consumes [2] [Iron]", "Requires at least [3] population", "Can upgrade to [Big Iron Smasher]"],
+		"promotions": ["Thick Plating I"],	
 		"attackSound": "shot"
 	},
 	//New-Ish Line
@@ -2102,6 +2179,22 @@
 		"uniques": ["[+25]% Strength <vs cities>", "Consumes [2] [Iron]", "Requires at least [4] population"],
 		"attackSound": "shot"
 	},	
+	{
+		"name": "Big Iron Smasher",
+		"unitType": "Cruiser",
+        "replaces": "Ethelium Based Cruiser",
+		"uniqueTo": "Ironnotaurs",
+		"movement": 2,
+		"strength": 120,
+		"cost": 267,
+		"requiredResource": "Ethelium",
+		"requiredTech": "Carrier Era Warships",
+		"obsoleteTech": "Gunnary & Plasma",
+		"upgradesTo": "Ethelium Plasma Cruiser",
+		"uniques": ["[+25]% Strength <vs cities>", "Consumes [4] [Iron]", "Requires at least [4] population"],
+		"promotions": ["Thick Plating II"],	
+		"attackSound": "shot"
+	},
 	{
 		"name": "Ethelium Plasma Cruiser",
 		"unitType": "Cruiser",

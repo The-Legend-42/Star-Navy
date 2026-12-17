@@ -482,9 +482,40 @@
 					//will probably add more minor alien factions here
 					"Humans",  "Clones", "Birgians",
 					],
-		"cities": ["Hopeful Beginnings", "Betterment", "Brigia Prime",
+		"cities": ["Hopeful Beginnings", "Betterment", "Brigia Prime", "Geotta",
 						],
 					},
+	
+	
+		{ 	//The Ironnotaurs are a large speices of alien made out of metal
+		"name": "Ironnotaurs",
+		"adjective": ["Ironnotorian"],			
+		"leaderName": "Dathixx-Rissckett'ek",
+		"preferredVictoryType": "Domination", //Will be changed
+		 
+		"startIntroPart1": "Sample text.",
+		"startIntroPart2": "Sample text.",
+		"declaringWar": "You are in our way, Beggon.",
+		"attacked": "You attack us, you are foolish. Do you really You expect to smash right through a wall of steel?",
+		"defeated": "Iron molten, heart aggon, so be it...",
+		"introduction": "Greetings we are Innotaurs we hail from the Innotaur Prime, who are you?",
+		"tradeRequest": "Will you trade with us?",
+		"innerColor": [190, 179, 196],
+		"outerColor": [128, 66, 42],
+		"uniqueName": "Metal Eaters"
+		"uniques": [
+					"[+50]% [Production] from every [Metal]"
+					//Iron
+					"Provides [1] [Iron] <after discovering [Asteroid Mining]>"
+					"Provides [2] [Iron] <after discovering [Fast Workships]>"
+					"Provides [2] [Iron] <after discovering [Mass Production Cruisers]>"
+					]			
+		"cities": [	"Ironnotaur Prime", "Ironnotaur Gakk", "Ironnotaur the Third", "Ironnis", "Orinnis", "Ironnotaur Takk", "Ironnotaur Sakk", "Glannis", "Prelannis", "Zevettannis"],
+	}	
+	
+	
+	
+	
 	
 	
 	

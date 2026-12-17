@@ -169,7 +169,18 @@
 			],
 		"requiredTech": "Fertilizers",
 	},
-
+	{ 
+		"name": "Irogaurt",
+		"uniqueTo": "Ironnotaurs",
+		"cost": 120,
+		"happiness": 1,
+		"production": 1,
+		"uniques": [
+			"Industry", 
+			"[+1 Food] from [Metal] tiles [in this city]",
+			],
+		"requiredTech": "Asteroid Processing",
+	},
 
 
 
