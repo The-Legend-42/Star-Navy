@@ -299,7 +299,7 @@
 		"happiness": 1,
 		"culture": 1,
 		"science": 1,
-		"uniques": ["Destroyed when the city is captured"],
+		"uniques": ["Destroyed when the city is captured", "Tournament"],
 		"requiredTech": "Tournaments",
 	},	
 	{ 
@@ -307,7 +307,7 @@
 		"happiness": 1,
 		"culture": 1,
 		"gold": 1,
-		"uniques": ["Destroyed when the city is captured"],
+		"uniques": ["Destroyed when the city is captured", "Tournament"],
 		"requiredTech": "Tournaments",
 	},	
 	{ 
@@ -1106,7 +1106,7 @@
 		"culture": 3,
 		"happiness": 1,		
 		"gold": 1,	
-		"uniques": ["Destroyed when the city is captured", ],	
+		"uniques": ["Destroyed when the city is captured", "Culture Center"],	
 		"requiredTech": "Culture Centers",
 	},	
 	{
@@ -1397,6 +1397,7 @@
 		"gold": 3,
 		"happiness": 2,
 		"isNationalWonder": true,
+		"uniques": ["Culture Center"],	
 		"requiredTech": "Culture Centers",
 	},	
 	{
@@ -1586,7 +1587,8 @@
 		"culture": 6,
 		"happiness": 4,
 		"isWonder": true,
-		"uniques": ["Cost increases by [15] per owned city",
+		"uniques": ["Culture Center",	
+					"Cost increases by [15] per owned city",
 					"Only available <if [Local culture center] is constructed in all [non-[Puppeted]] cities>",
 					"[1] Free Social Policies",
 					"[+10]% Golden Age length",],

@@ -788,6 +788,22 @@
 		"attackSound": "shot"
 	},
 	{
+		"name": "Spaceborn Bloomgun",
+		"unitType": "Space Artillery",
+        "replaces": "Spaceborn Railgun",
+		"uniqueTo": "Biotans",
+		"movement": 1,
+		"strength": 3,
+        "range": 2,
+		"rangedStrength": 10,
+		"cost": 38,
+		"requiredTech": "Lenses",
+		"obsoleteTech": "Magnetic Launch Systems",
+		"upgradesTo": "Maggner Gun",
+		"promotions": ["Living Ship"],	
+		"attackSound": "shot"
+	},	
+	{
 		"name": "Maggner Gun",
 		"unitType": "Space Artillery",
 		"movement": 1,
@@ -801,6 +817,23 @@
 		"uniques": ["Can move after attacking"],
 		"attackSound": "shot"
 	},
+	{
+		"name": "Elongated Bloomgun",
+		"unitType": "Space Artillery",
+        "replaces": "Maggner Gun",
+		"uniqueTo": "Biotans",
+		"movement": 1,
+		"strength": 4,
+        "range": 2,
+		"rangedStrength": 17,
+		"cost": 100,
+		"requiredTech": "Magnetic Launch Systems",
+		"obsoleteTech": "Vector Artillery",
+		"upgradesTo": "Vector Maggner Gun",
+		"uniques": ["Can move after attacking"],
+		"promotions": ["Living Ship"],	
+		"attackSound": "shot"
+	},	
 	{
 		"name": "Vector Maggner Gun",
 		"unitType": "Space Artillery",
@@ -895,6 +928,22 @@
 		"attackSound": "shot"	//Will change
 	},
 	{
+		"name": "Electromagnetic Bloomgun",
+		"unitType": "Space Laser",
+        "replaces": "Spaceborn Laser",
+		"uniqueTo": "Biotans",
+		"movement": 2,
+		"strength": 4,
+        "range": 3,
+		"rangedStrength": 20,
+		"cost": 135,
+		"requiredTech": "Lasers",
+		"obsoleteTech": "Laser Weaponry",
+		"upgradesTo": "Duel Lensed Spaceborn Laser",
+		"promotions": ["Living Ship"],	
+		"attackSound": "shot"	//Will change
+	},
+	{
 		"name": "Duel Lensed Spaceborn Laser",
 		"unitType": "Space Laser",
 		"movement": 1,
@@ -905,6 +954,22 @@
 		"requiredTech": "Laser Weaponry",
 		"obsoleteTech": "Long Range Aiming Systems",
 		"upgradesTo": "Simple Plasma Launcher",
+		"attackSound": "shot"	//Will change
+	},
+	{
+		"name": "Electromagnetic-Projector Bloomgun",
+		"unitType": "Space Laser",
+        "replaces": "Duel Lensed Spaceborn Laser",
+		"uniqueTo": "Biotans",
+		"movement": 2,
+		"strength": 5,
+        "range": 3,
+		"rangedStrength": 30,
+		"cost": 170,
+		"requiredTech": "Laser Weaponry",
+		"obsoleteTech": "Long Range Aiming Systems",
+		"upgradesTo": "Simple Plasma Launcher",
+		"promotions": ["Living Ship"],	
 		"attackSound": "shot"	//Will change
 	},
 	//New line
@@ -1034,6 +1099,22 @@
 		"upgradesTo": "Plasma Launcher",
 		"uniques": ["Can move after attacking"],
 		"attackSound": "shot"
+	},
+	{
+		"name": "Super Electromagnetic Bloomgun",
+		"unitType": "Space Laser", //laser not plasmsa
+        "replaces": "Simple Plasma Launcher",
+		"uniqueTo": "Biotans",
+		"movement": 2,
+		"strength": 10,
+        "range": 3,
+		"rangedStrength": 40,
+		"cost": 180,
+		"requiredTech": "Scientific Specialists",
+		"obsoleteTech": "Plasma Works",
+		"upgradesTo": "Plasma Launcher",
+		"promotions": ["Living Ship"],	
+		"attackSound": "shot"	//Will change
 	},
 	{
 		"name": "Plasma Launcher",
@@ -1368,8 +1449,7 @@
 					"Unbuildable","Can be purchased for [1000] [Faith] [in all cities]"		
 					//what it is
 					"Psychic Unit"],
-		"promotions": [///"Psychic", still unimplemented yet
-						],		
+		"promotions": ["Psychic"],		
 		"attackSound": "shot",
 	},
 	//Frigs
@@ -1438,8 +1518,7 @@
 					"Unbuildable","Can be purchased for [1400] [Faith] [in all cities]"		
 					//what it is
 					"Psychic Unit"],
-		"promotions": [///"Psychic", still unimplemented yet
-						],		
+		"promotions": ["Psychic"],		
 		"attackSound": "shot",
 	},
 	
@@ -1934,8 +2013,7 @@
 								  "Costs [500] [Consolidated Psychic Energy]"					
 					//what it is
 					"Psychic Unit"],
-		"promotions": [///"Psychic", still unimplemented yet
-						],		
+		"promotions": ["Psychic"],		
 		"attackSound": "shot",
 	},	
 	//Smaller faster cheeper Cruisers
@@ -1962,7 +2040,7 @@
 		"requiredTech": "Larger Warships",
 		"obsoleteTech": "Heavy Cruisers",
 		"upgradesTo": "Light cruiser",
-		"uniques": ["[+45]% Strength <vs cities>", "Consumes [2] [Iron]", "Requires at least [4] population","Heals [1] damage if it kills a unit",],
+		"uniques": ["[+45]% Strength <vs cities>", "Consumes [2] [Iron]", "Requires at least [4] population","Heals [1] damage if it kills a unit","Can upgrade to [Tyrant Mauler]"],
 		"promotions": ["Living Ship"],		
 		"attackSound": "shot"
 	},
@@ -2119,6 +2197,21 @@
 		"attackSound": "shot"
 	},
 	{
+		"name": "Tyrant Mauler",
+		"unitType": "Light cruiser",
+        "replaces": "Simple cruiser",
+		"uniqueTo": "Biotans",
+		"movement": 3,
+		"strength": 70,
+		"cost": 295,
+		"requiredTech": "Zoos",
+		"obsoleteTech": "Heavy Cruisers",
+		"upgradesTo": "Cruiser",
+		"uniques": ["[+45]% Strength <vs cities>", "Consumes [3] [Iron]", "Requires at least [5] population","Heals [1] damage if it kills a unit",],
+		"promotions": ["Living Ship"],	
+		"attackSound": "shot"
+	},
+	{
 		"name": "Cruiser",
 		"unitType": "Cruiser",
 		"movement": 2,
@@ -2187,7 +2280,6 @@
 		"movement": 2,
 		"strength": 120,
 		"cost": 267,
-		"requiredResource": "Ethelium",
 		"requiredTech": "Carrier Era Warships",
 		"obsoleteTech": "Gunnary & Plasma",
 		"upgradesTo": "Ethelium Plasma Cruiser",
@@ -3204,5 +3296,110 @@
 	 
 	
 	
+	
+	
+	
+	
+	
+	
+	
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	
+
+
+
+	//Barbarians
+	{
+		"name": "Void Worm",
+		"unitType": "Void Beast",
+		"uniqueTo": "Barbarians",
+		"replaces": "Rocket Ship",
+		"movement": 2,
+		"strength": 4,
+		"cost": 20,
+		"obsoleteTech": "Large Scale Plasmatic Propulsion",
+		"upgradesTo": "Great Void Worm",
+        "uniques": ["[-1] Sight","Can upgrade to [Tricklettot] <after discovering [Battle Cruisers]>",]
+		"promotions": ["Void Native"],	
+		"attackSound": "shot"
+	},
+	{
+		"name": "Tricklettot",
+		"unitType": "Void Beast",
+		"uniqueTo": "Barbarians",
+		"replaces": "Super Iron Head",
+		"movement": 3,
+		"strength": 15,
+		"cost": 100,
+		"requiredTech": "Super Iron Heads",
+		"obsoleteTech": "Larger Repair Ships",
+		"upgradesTo": "Dasher",
+        "uniques": ["[-1] Sight", "Can upgrade to [Senserbeast] <after discovering [Repair Ships]>",]
+		"promotions": ["Void Native"],	
+		"attackSound": "shot"
+	},
+	{
+		"name": "Senserbeast",
+		"unitType": "Void Beast",
+		"uniqueTo": "Barbarians",
+		"replaces": "Farseer",
+		"movement": 2,
+		"strength": 22,
+		"cost": 120,
+		"requiredTech": "Lightweight Engines",
+	//	"obsoleteTech": "Long Range Radar Systems",
+		"uniques": ["[+1] Sight", "Can move after attacking"],
+		"promotions": ["Void Native"],	
+		"attackSound": "shot"
+	},
+	{
+		"name": "Great Void Worm",
+		"unitType": "Void Beast",
+		"uniqueTo": "Barbarians",
+		"replaces": "Bulky Heavy Cruiser",
+		"movement": 2,
+		"strength": 55,
+		"cost": 200,
+		"requiredTech": "Battle Cruisers",
+	//	"obsoleteTech": "Large Scale Plasmatic Propulsion",
+        "uniques": ["Can move after attacking","[+20]% Strength <when defending>"]
+		"promotions": ["Void Native"],	
+		"attackSound": "shot"
+	},
+	{
+		"name": "Dasher",
+		"unitType": "Void Beast",
+		"uniqueTo": "Barbarians",
+		"replaces": "Fast Repair Ship",
+		"movement": 4,
+		"strength": 35,
+		"cost": 140,
+		"requiredTech": "Larger Repair Ships",
+	//	"obsoleteTech": "Larger Warships",
+        "uniques": ["[-1] Sight",]
+		"promotions": ["Void Native"],	
+		"attackSound": "shot"
+	},
+	//Starbug
 ]

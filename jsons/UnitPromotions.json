@@ -404,7 +404,7 @@
 	
 	{
 		"name": "Living Ship",
-		"uniques": [ "May heal outside of friendly territory", "All healing effects doubled", "Bio-Ship"],
+		"uniques": [ "May heal outside of friendly territory", "All healing effects doubled", "Bio-Ship", "Alive"],
     },
 
 	{
@@ -412,5 +412,12 @@
 		"uniques": ["[+100]% Strength <if it hasn't used other actions yet>"],
     },	
 	
-
+	{
+		"name": "Psychic", //Will be updated further in future updates
+		"uniques": [
+					"[+500]% Strength <vs [Barbarian] units>",
+					"[+20]% Strength <vs [Psychic Unit] units>",
+					"[-20]% Strength <vs [Psy-metal] units>",
+					],
+    },
 ]

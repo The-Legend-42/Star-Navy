@@ -93,6 +93,7 @@
 					"[-90]% weight to this choice for AI decisions",
 					]
     },
+
 ///////////////////////////////////////// Follower beliefs /////////////////////////////////////////
     {
         "name": "Ancient Wonders",
@@ -194,6 +195,16 @@
         "type": "Follower",
         "uniques": ["[+1 Science, +1 Culture] per [10] population [in cities following this religion]"]
     }
+	/*
+	{
+        "name": "Void Beast Taming",
+        "type": "Pantheon",
+        "uniques": [
+					"May capture killed [Void Beast] units"
+					"[-80]% weight to this choice for AI decisions",
+					]
+    },
+	*/
 ///////////////////////////////////////// Founder beliefs //////////////////////////////////////////
 
     {

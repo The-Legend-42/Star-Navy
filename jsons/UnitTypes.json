@@ -1,5 +1,5 @@
 [
-	//Civilian
+	//Civilian///
     {
         "name": "Civilian",
         "movementType": "Land"
@@ -8,6 +8,23 @@
         "name": "Infantry",
         "movementType": "Land"
     }
+	
+	
+	
+	
+	
+	///
+	{
+        "name": "Void Beast",
+        "movementType": "Land"
+        "uniques": ["Alive","Creature",]
+    },
+	{
+        "name": "Space Monster",
+        "movementType": "Land"
+        "uniques": ["Alive","Creature",]
+    },	
+	
 	
 	
 	
@@ -56,17 +73,17 @@
     },
 	{
         "name": "Support Ship",
-		"uniques": ["[+1] Sight", "Escort", "Military",]
+		"uniques": ["[+1] Sight", "Escort", "Military",		"Never appears as a Barbarian unit",]
         "movementType": "Land"
     },	
 	{
         "name": "Standard Carrier",
-		"uniques": ["Carrier", "Military", "Military",]
+		"uniques": ["Carrier", "Military", "Military",		"Never appears as a Barbarian unit",]
         "movementType": "Land"
     },		
 	{
         "name": "Drone Carrier",
-		"uniques": ["Carrier", "Military",]
+		"uniques": ["Carrier", "Military",		"Never appears as a Barbarian unit",]
         "movementType": "Land"
     },		
 	
@@ -76,32 +93,32 @@
 	//Direct Warship
 	{
         "name": "Repair Ship",
-		"uniques": ["All adjacent units heal [+5] HP when healing", "Warship", "Escort", "Military",]
+		"uniques": ["All adjacent units heal [+5] HP when healing", "Warship", "Escort", "Military",		"Never appears as a Barbarian unit",]
         "movementType": "Land"
     },
 	{
         "name": "Recon",
-		"uniques": ["[+2] Sight", "Warship", "Escort", "Military",]
+		"uniques": ["[+2] Sight", "Warship", "Escort", "Military",		"Never appears as a Barbarian unit",]
         "movementType": "Land"
     },
 	{
         "name": "Corvette",
-		"uniques": ["Can move after attacking", "Warship", "Escort", "Military",]
+		"uniques": ["Can move after attacking", "Warship", "Escort", "Military",		"Never appears as a Barbarian unit",]
         "movementType": "Land"
     },
 	{
         "name": "Frigate",
-		"uniques": ["[+1] Sight", "Can move after attacking", "Warship", "Escort", "Military",]
+		"uniques": ["[+1] Sight", "Can move after attacking", "Warship", "Escort", "Military",		"Never appears as a Barbarian unit",]
         "movementType": "Land"
     },
 	{
         "name": "Destroyer",
-		"uniques": ["[+1] Sight", "Warship", "Escort", "Military",]
+		"uniques": ["[+1] Sight", "Warship", "Escort", "Military",		"Never appears as a Barbarian unit",]
         "movementType": "Land"
     },
 	{
         "name": "Light cruiser",
-		"uniques": [
+		"uniques": ["Never appears as a Barbarian unit",
 					"Warship", "Cruisers", "Military",
 					"[+5]% Strength <vs [Rocket Ship] units> <when attacking>"
 					"[+5]% Strength <vs [Recon] units> <when attacking>"
@@ -113,7 +130,7 @@
     },
 	{
         "name": "Cruiser",
-		"uniques": [
+		"uniques": ["Never appears as a Barbarian unit",
 					"Warship", "Cruisers", "Military",
 					"[+20]% Strength <vs [Rocket Ship] units> <when attacking>"
 					"[+33]% Strength <vs [Recon] units> <when attacking>"
@@ -125,7 +142,7 @@
     },
 	{
         "name": "Heavy Cruiser",
-		"uniques": [
+		"uniques": ["Never appears as a Barbarian unit",
 					"Warship", "Cruisers", "Military",
 					"[+22]% Strength <vs [Rocket Ship] units> <when attacking>"
 					"[+35]% Strength <vs [Recon] units> <when attacking>"
@@ -137,7 +154,7 @@
     },
 	{
         "name": "Battle Cruiser",
-		"uniques": [
+		"uniques": ["Never appears as a Barbarian unit",
 					"Warship", "Cruisers", "Military",
 					"[+25]% Strength <vs [Rocket Ship] units> <when attacking>"
 					"[+38]% Strength <vs [Recon] units> <when attacking>"
@@ -149,7 +166,7 @@
     },
 	{
         "name": "Battleship",
-		"uniques": [
+		"uniques": ["Never appears as a Barbarian unit",
 					"Warship", "Battleships", "Military",
 					"[+25]% Strength <vs [Escort] units> <when attacking>",			
 					"[+25]% Strength <vs [Cruisers] units> <when attacking>",
@@ -158,7 +175,7 @@
     },
 	{
         "name": "Battleship-carrier",
-		"uniques": [
+		"uniques": ["Never appears as a Barbarian unit",
 					"Warship", "Battleships", "Carrier", "Military",
 					"[+20]% Strength <vs [Escort] units> <when attacking>",			
 					"[+20]% Strength <vs [Cruisers] units> <when attacking>",
@@ -167,7 +184,7 @@
     },
 	{
         "name": "Dreadnought",
-		"uniques": [
+		"uniques": ["Never appears as a Barbarian unit",
 					"Warship", "Dreadnoughts", "Military",
 					"[+25]% Strength <vs [Escort] units> <when attacking>",			
 					"[+25]% Strength <vs [Cruisers] units> <when attacking>",
@@ -180,17 +197,17 @@
 	//Artillery
 	{
         "name": "Space Artillery",
-		"uniques": ["Artillery", "Military",]
+		"uniques": ["Artillery", "Military",		"Never appears as a Barbarian unit",]
         "movementType": "Land"
     },
 	{
         "name": "Space Laser",
-		"uniques": ["Artillery", "Military",]
+		"uniques": ["Artillery", "Military",		"Never appears as a Barbarian unit",]
         "movementType": "Land"
     },
 	{
         "name": "Plasma Launcher",
-		"uniques": ["Artillery", "Military",]
+		"uniques": ["Artillery", "Military",		"Never appears as a Barbarian unit",]
         "movementType": "Land"
     },
 ]

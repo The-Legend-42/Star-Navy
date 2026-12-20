@@ -376,7 +376,95 @@
 	
 	
 	
-	
+	{
+        "name": "Tradition",
+        "era": "Great Transformation",
+        "priorities": {
+            "Neutral": 7,
+        //     "Cultural": 10,
+        //    "Diplomatic": 5,
+            "Domination": 7,
+        //    "Scientific": 3
+        },
+        "uniques": [
+            "Earn [10]% of killed [Void Beast] unit's [Strength] as [Culture]",
+            "Earn [20]% of killed [Space monster] unit's [Strength] as [Culture]",
+        ],
+        "policies": [
+            {
+                "name": "Grandeur",
+                "uniques": ["[+1 Gold, +1 Happiness] per [2] population [in capital]","[+10]% weight to this choice for AI decisions"],
+                "row": 1,
+                "column": 1
+            },
+            {
+                "name": "Traditional Pastimes",
+                "uniques": [ "[+1 Happiness] [in all cities]","[+25]% weight to this choice for AI decisions"],
+                "row": 1,
+                "column": 3
+            },
+            {
+                "name": "Trophies",
+                "uniques": ["[+1 Gold] [in capital]",
+							"Earn [10]% of killed [Void Beast] unit's [Cost] as [Gold]",
+							"Earn [50]% of killed [Space monster] unit's [Cost] as [Gold]",
+							"[+10]% weight to this choice for AI decisions"],
+                "row": 1,
+                "column": 5
+            },
+            {
+                "name": "Cultural Landmarks",
+                "uniques": [
+                    "[+3 Culture] [in all cities with a world wonder]",
+					"[+1 Culture] from every [Culture Center]" //tecnically unavaiable when first unlocked unless you conquer one from another civ
+                    "[-10]% weight to this choice for AI decisions"],
+				"requires": ["Grandeur","Traditional Pastimes",],
+                "row": 2,
+                "column": 1
+            },
+            {
+                "name": "Activities",
+                "uniques": ["[+1 Culture, +1 Production, +1 Happiness] from every [Tournament]",],
+                "requires": ["Traditional Pastimes",],
+                "row": 2,
+                "column": 3
+            },
+            {
+                "name": "Established Market",
+                "uniques": ["[Gold] cost of purchasing items in cities [-5]%",],
+                "requires": ["Traditional Pastimes","Trophies",],
+                "row": 2,
+                "column": 5
+            },
+            {
+                "name": "Heratige",
+                "uniques": [ "[+2 Culture] [in capital]",
+							 "[-50]% maintenance cost for [Culture] buildings [in all cities] <when not at war>"
+							 "[-25]% maintenance cost for [Culture] buildings [in all cities] <when at war>"],
+                "requires": ["Cultural Landmarks","Activities"],
+                "row": 3,
+                "column": 1
+            },			
+	            {
+                "name": "Military Tradition",
+                "uniques": ["[+50]% XP gained from combat <for [Military] units>"],
+                "requires": ["Established Market","Activities"],
+                "row": 3,
+                "column": 5
+            },			
+			
+            {
+                "name": "Tradition Complete",
+                "uniques": [
+                    "[+1 Culture] from every [Local Collage]",
+                    "[+1 Culture] from every [Iconic Tower]",
+                    "[+1 Culture] from every [Orchestra]",
+                    "[+1 Happiness] from every [Festival Field]"			
+                    "Get the leader title of [Keeper of tradition [leaderName]]"
+                ]
+            }
+        ]
+    },
 	
 	
 	
