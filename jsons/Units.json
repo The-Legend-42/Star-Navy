@@ -2077,7 +2077,7 @@
 		"requiredTech": "Mass Production Cruisers",
 		"obsoleteTech": "Efficient Production Methodology",
 		"upgradesTo": "Efficient Light Cruiser",
-		"uniques": ["[+25]% Strength <vs cities>", "Consumes [1] [Iron]", "Requires at least [3] population", "Can upgrade to [Elegant Ethelium Plasma Cruiser] <after discovering [Elegant Plasma Cruisers>"],
+		"uniques": ["[+25]% Strength <vs cities>", "Consumes [1] [Iron]", "Requires at least [3] population", "Can upgrade to [Elegant Ethelium Plasma Cruiser] <after discovering [Elegant Plasma Cruisers]>"],
 		"attackSound": "shot"
 	},
 	{
@@ -2424,7 +2424,7 @@
 		"cost": 365,
 		"requiredResource": "Uranium",
 		"requiredTech": "Large Scale Plasmatic Propulsion",
-		"obsoleteTech": "Ethelium Tecnology",
+		"obsoleteTech": "Ethelium Technology",
 		"upgradesTo": "Early Battleship",
 		"uniques": ["[+33]% Strength <vs cities>", "Consumes [3] [Iron]", "Requires at least [7] population"],
 		"attackSound": "shot"
@@ -2437,7 +2437,7 @@
 		"strength": 130,
 		"cost": 365,
 		"requiredResource": "Ethelium",
-		"requiredTech": "Ethelium Tecnology",
+		"requiredTech": "Ethelium Technology",
 		"obsoleteTech": "Elegant Battleships",
 		"upgradesTo": "Ethelium Plasma Battle Cruiser",
 		"uniques": ["[+33]% Strength <vs cities>", "Consumes [3] [Iron]", "Requires at least [7] population"],
@@ -2451,7 +2451,7 @@
 		"movement": 2,
 		"strength": 144,
 		"cost": 385,
-		"requiredTech": "Ethelium Tecnology",
+		"requiredTech": "Ethelium Technology",
 		"obsoleteTech": "Elegant Battleships",
 		"upgradesTo": "Ethelium Plasma Battle Cruiser",
 		"uniques": ["[+33]% Strength <vs cities>", "Consumes [2] [Ethelium]", "Requires at least [7] population"],
@@ -2564,7 +2564,7 @@
 		"strength": 165,
 		"cost": 425,
 		"requiredResource": "Ethelium",
-		"requiredTech": "Ethelium Tecnology",
+		"requiredTech": "Ethelium Technology",
 		"obsoleteTech": "Elegant Battleships",
 		"upgradesTo": "Elegant Battleship",
 		"uniques": ["[+33]% Strength <vs cities>", "Consumes [5] [Iron]", "Requires at least [10] population"],
@@ -3340,7 +3340,9 @@
 		"cost": 20,
 		"obsoleteTech": "Large Scale Plasmatic Propulsion",
 		"upgradesTo": "Great Void Worm",
-        "uniques": ["[-1] Sight","Can upgrade to [Tricklettot] <after discovering [Battle Cruisers]>",]
+        "uniques": ["[-1] Sight",
+					"Can upgrade to [Tricklettot] <after discovering [Battle Cruisers]>",
+					"Can upgrade to [Dasher] <after discovering [Trade Centers]>",]
 		"promotions": ["Void Native"],	
 		"attackSound": "shot"
 	},
@@ -3368,8 +3370,11 @@
 		"strength": 22,
 		"cost": 120,
 		"requiredTech": "Lightweight Engines",
-	//	"obsoleteTech": "Long Range Radar Systems",
-		"uniques": ["[+1] Sight", "Can move after attacking"],
+		"obsoleteTech": "Large Scale Plasmatic Propulsion",
+		"upgradesTo": "Prinkellops",	
+		"uniques": ["[+1] Sight", "Can move after attacking", 
+					"Can upgrade to [Great Void Worm] <after discovering [Small Scale Plasmatic Propulsion]>",
+					"Can upgrade to [Void Singer] <after discovering [Electronic Dischargers]>",],
 		"promotions": ["Void Native"],	
 		"attackSound": "shot"
 	},
@@ -3382,8 +3387,10 @@
 		"strength": 55,
 		"cost": 200,
 		"requiredTech": "Battle Cruisers",
-	//	"obsoleteTech": "Large Scale Plasmatic Propulsion",
-        "uniques": ["Can move after attacking","[+20]% Strength <when defending>"]
+		"obsoleteTech": "Ethelium Technology",
+		"upgradesTo": "Armoured Void Worm",	
+        "uniques": ["Can move after attacking","[+20]% Strength <when defending>",
+					"Can upgrade to [Prinkellops] <after discovering [Elium Technology]>",]
 		"promotions": ["Void Native"],	
 		"attackSound": "shot"
 	},
@@ -3401,5 +3408,50 @@
 		"promotions": ["Void Native"],	
 		"attackSound": "shot"
 	},
+	{
+		"name": "Prinkellops",
+		"unitType": "Space Monster",
+		"uniqueTo": "Barbarians",
+		"replaces": "NEP Coloniser",
+		"movement": 3,
+		"strength": 80,
+		"cost": 200,
+		"requiredTech": "Large Scale Plasmatic Propulsion",
+	//	"obsoleteTech": "Long Range Radar Systems",
+		"uniques": ["Can move after attacking","Can instantly construct a [Prinkellop Nest] improvement <for all movement> <upon turn start> <with [80] priority>", ],
+		"promotions": ["Void Native", "Targeted Assault",],	
+		"attackSound": "shot"
+	},
+	{
+		"name": "Void Singer",
+		"unitType": "Void Beast",
+		"uniqueTo": "Barbarians",
+		"replaces": "Guarded Farseer",
+		"movement": 2,
+		"strength": 30,
+		"cost": 140,
+		"requiredTech": "Electronic Dischargers",
+	//	"obsoleteTech": "Long Range Radar Systems",	
+		"uniques": ["[+2] Sight", "Can move after attacking",],
+		"promotions": ["Void Native","Harasser"],		
+		"attackSound": "shot"
+	},
+	{
+		"name": "Armoured Void Worm",
+		"unitType": "Void Beast",
+		"uniqueTo": "Barbarians",
+		"replaces": "Efficient Heavy Cruiser",
+		"movement": 2,
+		"strength": 68,
+		"cost": 300,
+		"requiredTech": "Ethelium Research",
+	//	"obsoleteTech": "Large Scale Plasmatic Propulsion",
+        "uniques": ["Can move after attacking","[+20]% Strength <when defending>"]
+		"promotions": ["Void Native", "Thick Skin I",]
+		"attackSound": "shot"
+	},
+	
+
+
 	//Starbug
 ]

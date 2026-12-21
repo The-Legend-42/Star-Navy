@@ -41,7 +41,7 @@
 
 	{
 		"name": "Sortie",
-		"prerequisites": ["Armor Busting Munitions II"],
+		"prerequisites": ["Armor Busting Munitions II","Automation Algorithms II"],
 		"uniques": [
 					"Only available <after discovering [Increased Starfighter Speed]>",		
 					"[1] extra interceptions may be made per turn", 
@@ -50,6 +50,26 @@
        "column": 11,
         "row": 2
 	},
+
+	
+	//Dronefighters
+	{
+		"name": "Automation Algorithms I",
+		"uniques": [	"[-20]% maintenance costs"],
+		"unitTypes": ["Dronefighter",],
+        "column": 12,
+        "row": 1,
+    },	
+	{
+		"name": "Automation Algorithms II",
+		"prerequisites": ["Automation I"],
+		"uniques": ["[-20]% maintenance costs"],
+		"unitTypes": ["Dronefighter",],
+        "column": 12,
+        "row": 2,
+    },	
+
+
 
 	
 	
@@ -97,7 +117,7 @@
 	//Suport Ships Carriers and Recon
 	{
 		"name": "Expanded Radar I",
-		"prerequisites": ["Experienced Repair Crew I","Carrier Plating I",],
+		"prerequisites": ["Experienced Repair Crew I","Carrier Plating I","Mobility I","Electronic Countermeasures I",],
 		"uniques": ["[+1] Sight"],
 		"unitTypes": ["Recon", "Support Ship","Standard Carrier", "Drone Carrier"],
         "column": 8,
@@ -150,8 +170,21 @@
         "column": 2,
         "row": 3
 	},
-	
-	
+	{
+		"name": "Mobility I",
+		"uniques": ["[+1] Movement"],
+		"unitTypes": ["Recon","Corvette","Frigate", "Destroyer"],
+        "column": 13
+        "row": 1
+	},
+	{
+		"name": "Mobility II",
+		"prerequisites": ["Mobility I"],
+		"uniques": ["[+1] Movement"],
+		"unitTypes": ["Recon","Corvette","Frigate",],
+        "column": 13
+        "row": 2
+	},
 	
 	
 	
@@ -377,6 +410,54 @@
 
 
 
+
+
+
+
+
+	//Creatures
+	{
+		"name": "Thick Skin I",
+		"uniques": ["[+10]% Strength <when defending>"],
+		"unitTypes": ["Void Beast","Space Monster",],
+       "column": 100,
+        "row": 1
+    },
+	{
+		"name": "Thick Skin II",
+		"prerequisites": ["Thick Skin I",],
+		"uniques": ["[+10]% Strength <when defending>"],
+		"unitTypes": ["Void Beast","Space Monster",],
+        "column": 100,
+        "row": 2
+    },
+	{
+		"name": "Thick Skin III",
+		"prerequisites": ["Thick Skin II",],
+		"uniques": ["[+15]% Strength <when defending>"],
+		"unitTypes": ["Void Beast","Space Monster",],
+        "column": 100,
+        "row": 3
+    },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 	//Other
 	
 	{
@@ -419,5 +500,9 @@
 					"[+20]% Strength <vs [Psychic Unit] units>",
 					"[-20]% Strength <vs [Psy-metal] units>",
 					],
+    },
+	{
+		"name": "Bio Armour", //Will be updated further in future updates
+		"uniques": ["[+35]% Strength <when defending>", "[+1] HP when healing"],
     },
 ]

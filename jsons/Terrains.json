@@ -398,6 +398,7 @@
 			"Ring"
 			"Rough terrain",		
 			"Rare feature",
+			"Space Rocks",
 			"[+3] Strength for cities built on this terrain"
 			"[+10] to Fertility for Map Generation",
 			"Considered [Desirable] when determining start locations",
@@ -432,6 +433,7 @@
 			"Asteroid"
 			"Rough terrain",		
 			"Rare feature",
+			"Space Rocks",
 			"A Region is formed with at least [35]% [Asteroid Field] tiles and [Barren Planet] tiles, with priority [4]",
 			"A Region is formed with at least [35]% [Desert Planet] tiles and [Barren Planet] tiles, with priority [4]",
 			"A Region is formed with at least [35]% [Lush Planet] tiles and [Barren Planet] tiles, with priority [4]",

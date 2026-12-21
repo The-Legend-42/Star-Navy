@@ -450,6 +450,7 @@
 		"name": "Business Collage",
 		"specialistSlots": {"Professor": 1, "Economist": 2, "Trader": 2, "Mathematician": 1},
 		"percentStatBonus": {"gold": 15},
+		"cost": 145,
 		"gold": 3,
 		"culture": 1,
 		"science": 1,
@@ -1260,6 +1261,17 @@
 	
 	//National Wonders
 	{
+		"name": "Cultural Domminicon",
+		"cost": 2000,
+		"isNationalWonder": true,
+		"uniques": [
+			"Only available <when [Cultural] Victory is enabled>",
+			"Unavailable <when number of [Completed Policy branches] is less than [10]>", 
+			"Triggers a global alert upon build start",
+			"Triggers a Cultural Victory upon completion", 
+			"Cannot be hurried"]
+	},
+	{
 		"name": "Super Cenima",
 		"happiness": 5,
 		"culture": 1,
@@ -1426,7 +1438,19 @@
 		"requiredBuilding": "Famous Restaurant"
 		"requiredTech": "Grand Cuisine",
 	},	
-
+	{
+		"name": "Cultural Annex", //BUFFS The Cultural Domminicon in post Victory, or can be used on its own if culturye Victory is disables
+		"isNationalWonder": true,
+		"uniques": [
+			"<in cities with a [Culture]>"
+			"[+20]% Culture cost of adopting new Policies",
+			"[+10 Culture] <in cities with a [Cultural Domminicon]> <when [Cultural] Victory is enabled>"
+			"Unavailable <when number of [Completed Policy branches] is less than [10]>", 
+			"Triggers a global alert upon completion"
+			"Cannot be hurried"
+			]
+		"requiredTech": "The Cultural Annex",
+	},
 
 
 	

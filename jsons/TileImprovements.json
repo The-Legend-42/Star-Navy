@@ -113,6 +113,7 @@
 		"techRequired": "Introductory Starforts",
 		"turnsToBuild": 20,
 		"uniques": [
+			"Starforts"
 			"Great Improvement",			
 			"Costs [1] [Gold] per turn"
 			"Gives a defensive bonus of [85]%", "[1] Sight"
@@ -129,6 +130,7 @@
 		"techRequired": "Starforts",
 		"turnsToBuild": 25,
 		"uniques": [
+			"Starforts"
 			"Great Improvement",			
 			"Costs [2] [Gold] per turn"
 			"Gives a defensive bonus of [100]%", "[1] Sight"
@@ -255,7 +257,11 @@
 		"uniques": ["Unpillagable", "Unbuildable", "Excluded from map editor", "Marks a barbarian camp"],
         "civilopediaText": [{"text":"Home to uncivilized barbarians, will spawn a hostile unit from time to time"}]
 	},
-	
+	{
+		"name": "Prinkellop Nest",
+		"terrainsCanBeBuiltOn": ["Asteroid Field"],
+		"uniques": ["Unpillagable", "Unbuildable", "Excluded from map editor", "Marks a barbarian camp",  "Free [Senserbeast] appears <every [3] turns>","Free [Great Void Worm] appears <every [7] turns>","Free [Prinkellops] appears <every [15] turns>"],
+	},	
 	///
 	
 ]

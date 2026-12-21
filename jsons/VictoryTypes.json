@@ -13,4 +13,11 @@
         "victoryString": "You have achieved victory through mastery of Tecnology! With the Supreme Data Matrix at hand you hold the advantage over anyone who threatens your hegemony. Your triumph will be remembered for eons to come!",
         "defeatString": "You have been defeated. Your civilization has lost the race, somone else has the Supreme Data Matrix. But your people do not despair, for they know that one day you shall return - and lead them forward to victory!"
     },
+    {
+        "name": "Cultural",
+        "victoryScreenHeader": "Complete 10 policy branches and build the Utopia Project to win!",
+        "milestones": ["Complete [10] Policy branches", "Build [Cultural Domminicon]"],
+        "victoryString": "You have achieved victory through the awesome power of your Culture. Your civilization's greatness - the magnificence of its monuments and the power of its artists - have astounded the world! Poets will honor you as long as beauty brings gladness to a weary heart.",
+        "defeatString": "You have been defeated. Your civilization has been overwhelmed by its many foes. But your people do not despair, for they know that one day you shall return - and lead them forward to victory!"
+    },
 ]

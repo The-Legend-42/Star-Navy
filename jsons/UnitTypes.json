@@ -69,6 +69,7 @@
 	//General
     {
         "name": "Rocket Ship",
+		"uniques": ["Never appears as a Barbarian unit",]
         "movementType": "Land"
     },
 	{
