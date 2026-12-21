@@ -11,6 +11,14 @@ Units:
 
 Promotions:
 [Expanded Radar] https://www.flaticon.com/free-icon/radar_8279917?related_id=8257496&origin=search
+[Targeted Assault] https://www.flaticon.com/free-icon/stars_7104137
+[Artillery Adjustments] https://www.flaticon.com/free-icon/angle_17681891
+[Harasser] https://thenounproject.com/icon/lance-with-banner-4112759/
+[Electronic Countermeasures] https://www.flaticon.com/free-icon/cyber-threat_17840431
+[Basic Active Defence Systems] https://www.flaticon.com/free-icon/shield_18067730
+[Bio Armour] https://www.flaticon.com/free-icon/defence_12839397
+[Powerful Volley] https://www.flaticon.com/free-icon/artillery_9522082?related_id=9522173&origin=search
+
 
 Religions:
 [God Emperor] Edited version of https://www.magnific.com/icon/eagle_4600694#fromView=search&page=2&position=6&uuid=648ab6e0-af7a-4368-92f5-66da8d48e537
@@ -20,10 +28,12 @@ Techs:
 [Fertilizers] https://www.magnific.com/icon/compostable_5367849#fromView=search&page=1&position=7&uuid=d54395d8-d568-4bb4-9390-2e18c886aed4
 [Magnetic Launch Systems] https://www.magnific.com/icon/rotate_10591040#fromView=search&page=1&position=5&uuid=24a9f83c-3129-4c26-8f44-a80a58bab250
 [Psychics Arts] https://www.flaticon.com/free-icon/mind_10083876
+[Asteroid Carving] https://www.flaticon.com/free-icon/product_13271513
+
 
 Policy Icons:
-<a href="https://www.flaticon.com/free-icons/chemistry" title="chemistry icons">Chemistry icons created by Magnific - Flaticon</a>
-<a href="https://www.flaticon.com/free-icons/chemical" title="chemical icons">Chemical icons created by Magnific - Flaticon</a>
+[Research] <a href="https://www.flaticon.com/free-icons/chemistry" title="chemistry icons">Chemistry icons created by Magnific - Flaticon</a>
+[Integrated Research] <a href="https://www.flaticon.com/free-icons/chemical" title="chemical icons">Chemical icons created by Magnific - Flaticon</a>
 
 Resource Icons:
 [Space Ice] https://www.flaticon.com/free-icon/ice-cube_2458112
