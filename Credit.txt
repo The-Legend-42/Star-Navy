@@ -18,6 +18,12 @@ Promotions:
 [Basic Active Defence Systems] https://www.flaticon.com/free-icon/shield_18067730
 [Bio Armour] https://www.flaticon.com/free-icon/defence_12839397
 [Powerful Volley] https://www.flaticon.com/free-icon/artillery_9522082?related_id=9522173&origin=search
+[Delayed Action Bombs] https://www.flaticon.com/free-icon/bomb_3464631 and https://www.flaticon.com/free-icon/timer_2421935
+[Flak Bombs] https://www.flaticon.com/free-icon/explosion_5940545
+[Thick Skin] https://www.flaticon.com/free-icon/skin-protection_16910475
+[Carrier Plating] https://www.flaticon.com/free-icon/metal_17041932
+[Thick Plating] https://www.flaticon.com/free-icon/sheets_18362358
+
 
 
 Religions:
