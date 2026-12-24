@@ -141,7 +141,7 @@
 	},	
 	{ 
 		"name": "Pyramid of Luxury",
-		"uniqueTo": "Teal Epire",
+		"uniqueTo": "Teal Empire",
 		"cost": 400,
 		"gold": 2,
 		"happiness": 1,
@@ -478,7 +478,6 @@
 		"requiredBuilding": "Photonic Computer",
 		"requiredTech": "Engineering Specialists",
 	},
-	
 	{ 
 		"name": "Math Hall",
 		"specialistSlots": {"Economist": 2,"Mathematician": 2,},
@@ -857,7 +856,8 @@
 		"name": "Podcast Recording Studio",
 		"specialistSlots": {"Podcaster": 1},	
 		"culture": 3,	
-		"science": 1,		
+		"science": 1,
+		"uniques": ["Podcasts"],	
 		"requiredTech": "Entertainers",
 	},
 	{ 
@@ -1116,6 +1116,7 @@
 		"faith": 3,
 		"culture": 2,
 		"happiness": 1,	
+		"uniques": ["Podcasts"],		
 		"requiredTech": "Religious Podcasts",
 	},	
 	{ 
@@ -1167,7 +1168,7 @@
 		"cost": 433,
 		"cityHealth": 10,
 		"maintenance": 1,	
-		"uniques": [
+		"uniques": ["Military Institution"
 					"New [Military] units start with [15] XP [in this city]", 
 					"Destroyed when the city is captured"],
 		"requiredTech": "Wartime Preperations",
@@ -1235,12 +1236,66 @@
 		"uniques": ["Only available <in cities without a [Food Lab]>",],
 		"requiredTech": "Engineered food",
 	},
-	
 
-	
+	{ 
+		"name": "Military Collage",
+		"specialistSlots": {"Professor": 1, "Strategist": 2,"Engineer": 1, "Chemist": 1,},
+		"cityHealth": 20,
+		"cityStrength": 2,
+		"culture": 3,
+		"maintenance": 2,
+		"uniques": ["Military Institution",
+					"Destroyed when the city is captured",
+					"Only available <after adopting [Military Tradition]>",
+					"Only available <if [Barracks] is constructed> <in this city>", 
+					///
+					"New [Military] units start with [15] XP [in this city]"
+					"Educational Institution", "Military Institution", 
+					],
+		"requiredBuilding": "Local Collage",
+		"requiredTech": "Stategists & Generals",
+	},
+	{ 
+		"name": "Military Academy",
+		"specialistSlots": {"Professor": 1, "Strategist": 3,"Engineer": 1, "Chemist": 1, "Mathematician": 1,},
+		"cost": 850,
+		"cityHealth": 30,
+		"cityStrength": 3,
+		"culture": 2,
+		"maintenance": 3,
+		"uniques": [
+					"Destroyed when the city is captured",
+					"Only available <after adopting [Military Tradition]>",
+					"Only available <if [Barracks] is constructed> <in this city>", 
+					///
+					"New [Military] units start with [15] XP [in this city]"
+					"Educational Institution", "Military Institution", 
+					],
+		"requiredBuilding": "Military Collage",
+		"requiredTech": "Stategists & Generals",
+	},					
+	{ 
+		"name": "Shelter",
+		"cost": 1000,
+		"cityHealth": 100,
+		"maintenance": 3,
+		"uniques": ["Destroyed when the city is captured",],
+		"requiredTech": "Super Sturdy Constructions"
+	},					
+	{ 
+		"name": "City Defence Feild",
+		"cost": 2000,
+		"cityHealth": 200,
+		"science": 2,
+		"happiness": 2,
+		"maintenance": 10,
+		"uniques": ["Destroyed when the city is captured",],
+		"requiredTech": "Energy Fields"
+	},						
 					
-					
-					
+		
+
+			
 					
 					
 					
@@ -1451,7 +1506,20 @@
 			]
 		"requiredTech": "The Cultural Annex",
 	},
-
+	{ 
+		"name": "Podcaster Palace",
+		"specialistSlots": {"Podcaster": 10,},
+		"happiness": 10,
+		"culture": 5,
+		"gold": 5,	
+		"isNationalWonder": true,
+		"uniques": ["Podcasts"
+					"Free Social Policy",
+					"Gain [500] [Science]"
+					"Only available <if [Podcast Recording Studio] is constructed in all [non-[Puppeted]] cities>",
+					"Cost increases by [30] per owned city"]	
+		"requiredTech": "The Podcaster Palace",
+	},	
 
 	
 
@@ -1645,7 +1713,7 @@
 							"Empire enters golden age",
 							"[+1] population in a random city",
 							//Restrictions
-		"Requires at least [50 population", "Triggers a global alert upon completion", "Cannot be hurried"],
+		"Requires at least [50] population", "Triggers a global alert upon completion", "Cannot be hurried"],
 		"requiredTech": "The Athleton",
 	},	
 	{ 

@@ -168,7 +168,7 @@
 	{
         "name": "Battleship",
 		"uniques": ["Never appears as a Barbarian unit",
-					"Warship", "Battleships", "Military",
+					"Warship", "Battleships", "Military", "Head Leader", //Head leader as in convetional ships battleship sized or larger
 					"[+25]% Strength <vs [Escort] units> <when attacking>",			
 					"[+25]% Strength <vs [Cruisers] units> <when attacking>",
 					],
@@ -177,7 +177,7 @@
 	{
         "name": "Battleship-carrier",
 		"uniques": ["Never appears as a Barbarian unit",
-					"Warship", "Battleships", "Carrier", "Military",
+					"Warship", "Battleships", "Carrier", "Military", "Head Leader",
 					"[+20]% Strength <vs [Escort] units> <when attacking>",			
 					"[+20]% Strength <vs [Cruisers] units> <when attacking>",
 					],
@@ -186,7 +186,7 @@
 	{
         "name": "Dreadnought",
 		"uniques": ["Never appears as a Barbarian unit",
-					"Warship", "Dreadnoughts", "Military",
+					"Warship", "Dreadnoughts", "Military", "Head Leader",
 					"[+25]% Strength <vs [Escort] units> <when attacking>",			
 					"[+25]% Strength <vs [Cruisers] units> <when attacking>",
 					"[+10]% Strength <vs [Battleships] units> <when attacking>",

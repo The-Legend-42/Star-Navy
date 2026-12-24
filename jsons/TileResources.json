@@ -208,7 +208,7 @@
 	
 
 	
-	
+	//"Land units may cross [Forest] tiles after the first [Melee] is earned"
 		//Luxury resources
 	{
 		"name": "Space Whale",

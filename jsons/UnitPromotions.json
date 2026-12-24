@@ -37,11 +37,53 @@
         "column": 10,
         "row": 3,
     },
-
-
+	{
+		"name": "Dogfighting I",
+		"uniques": ["[+33]% Strength when performing Air Sweep", "Only available <after discovering [Improved Bombing]>"],
+		"unitTypes": ["Starfighter"],
+        "column": 16,
+        "row": 1
+	},
+	{
+		"name": "Dogfighting II",
+		"prerequisites": ["Dogfighting I"],
+		"uniques": ["[+33]% Strength when performing Air Sweep", "Only available <after discovering [Improved Bombing]>"],
+		"unitTypes": ["Starfighter"],
+        "column": 16,
+        "row": 2
+	},
+	{
+		"name": "Dogfighting III",
+		"prerequisites": ["Dogfighting II"],
+		"uniques": ["[+34]% Strength when performing Air Sweep", "Only available <after discovering [Improved Bombing]>"],
+		"unitTypes": ["Starfighter"],
+        "column": 16,
+        "row": 3
+	},
+	/*
+	{
+		"name": "Dogfighting IV",
+		"prerequisites": ["Dogfighting III"],
+		"uniques": ["[+50]% Strength when performing Air Sweep", "Only available <after discovering [Improved Bombing]>"], //later
+		"unitTypes": ["Starfighter"],
+        "column": 16,
+        "row": 4
+	},
+	{
+		"name": "Dogfighting IV",
+		"prerequisites": ["Dogfighting III"],
+		"uniques": ["[+50]% Strength when performing Air Sweep", "Only available <after discovering [Improved Bombing]>"],
+		"unitTypes": ["Starfighter"],
+        "column": 16,
+        "row": 5
+	},
+	*/
+	
+	
+	//Fighters
 	{
 		"name": "Sortie",
-		"prerequisites": ["Armor Busting Munitions II","Automation Algorithms II"],
+		"prerequisites": ["Armor Busting Munitions II","Automation Algorithms II", "Dogfighting II"],
 		"uniques": [
 					"Only available <after discovering [Increased Starfighter Speed]>",		
 					"[1] extra interceptions may be made per turn", 
@@ -62,7 +104,7 @@
     },	
 	{
 		"name": "Automation Algorithms II",
-		"prerequisites": ["Automation I"],
+		"prerequisites": ["Automation Algorithms I"],
 		"uniques": ["[-20]% maintenance costs"],
 		"unitTypes": ["Dronefighter",],
         "column": 12,
@@ -70,6 +112,75 @@
     },	
 
 
+
+	//Starbombers
+	{
+		"name": "Delayed Action Bombs I",
+		"uniques": ["[+50]% Strength <vs cities>",
+					"[+20]% Strength <vs [Head Leader] units>", 
+					"[-20]% Strength <vs [Escort] units>",
+					"[-33]% weight to this choice for AI decisions"		
+					"Only available <after discovering [Improved Bombing]>"
+					],
+		"unitTypes": ["Starbomber",],
+        "column": 14,
+        "row": 1,
+    },	
+	{
+		"name": "Delayed Action Bombs II",
+		"prerequisites": ["Delayed Action Bombs I"],
+		"uniques": ["[+50]% Strength <vs cities>",
+					"[+20]% Strength <vs [Head Leader] units>", 
+					"[-20]% Strength <vs [Escort] units>",
+					"[-33]% weight to this choice for AI decisions"		
+					"Only available <after discovering [Improved Bombing]>"
+					],
+		"unitTypes": ["Starbomber",],
+        "column": 14,
+        "row": 2,
+    },
+	{
+		"name": "Delayed Action Bombs III",
+		"prerequisites": ["Delayed Action Bombs II"],
+		"uniques": ["[+50]% Strength <vs cities>",
+					"[+20]% Strength <vs [Head Leader] units>", 
+					"[-20]% Strength <vs [Escort] units>",
+					"[-33]% weight to this choice for AI decisions"		
+					"Only available <after discovering [Improved Bombing]>"
+					],
+		"unitTypes": ["Starbomber",],
+        "column": 14,
+        "row": 3,
+    },
+	{
+		"name": "Flak Bombs I",
+		"uniques": ["[+40]% Strength <vs [Escort] units>", 
+					"Only available <after discovering [Improved Bombing]>"
+					],
+		"unitTypes": ["Starbomber",],
+        "column": 15,
+        "row": 1,
+    },	
+	{
+		"name": "Flak Bombs II",
+		"prerequisites": ["Flak Bombs I"],
+		"uniques": ["[+40]% Strength <vs [Escort] units>", 
+					"Only available <after discovering [Improved Bombing]>"
+					],
+		"unitTypes": ["Starbomber",],
+        "column": 15,
+        "row": 2,
+    },
+	{
+		"name": "Flak Bombs III",
+		"prerequisites": ["Flak Bombs II"],
+		"uniques": ["[+40]% Strength <vs [Escort] units>", 
+					"Only available <after discovering [Improved Bombing]>"
+					],
+		"unitTypes": ["Starbomber",],
+        "column": 15,
+        "row": 3,
+    },
 
 	
 	
@@ -173,7 +284,7 @@
 	{
 		"name": "Mobility I",
 		"uniques": ["[+1] Movement"],
-		"unitTypes": ["Recon","Corvette","Frigate", "Destroyer"],
+		"unitTypes": ["Recon","Corvette","Frigate", "Destroyer","Rocket Ship",],
         "column": 13
         "row": 1
 	},
@@ -181,7 +292,7 @@
 		"name": "Mobility II",
 		"prerequisites": ["Mobility I"],
 		"uniques": ["[+1] Movement"],
-		"unitTypes": ["Recon","Corvette","Frigate",],
+		"unitTypes": ["Recon","Corvette","Frigate","Rocket Ship",],
         "column": 13
         "row": 2
 	},
@@ -381,7 +492,7 @@
 	{
 		"name": "Escape Engines",
 		"uniques": ["Can move after attacking", "[-50]% weight to this choice for AI decisions"],
-		"prerequisites": ["Artillery Engines"],
+		"prerequisites": ["Artillery Engines", "Mobility II"],
 		"unitTypes": ["Space Artillery","Space Laser","Plasma Launcher", "Rocket Ship",],
         "column": 6,
         "row": 3

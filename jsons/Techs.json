@@ -2048,7 +2048,120 @@
 				"quote": "'Our Starforts are now more beutiful than ever before' - Spaceman"
 			},
 		] 
+	},
+	{
+		"columnNumber": 41,
+		"era": "Improvement Era",
+		"techCost": 4000,
+		"buildingCost": 700,
+		"wonderCost": 1400,
+		"techs": [
+			{
+				"name": "Super Sturdy Constructions",
+				"row": 3,
+				"prerequisites": [ "Asteroid Harvesting","Portal reaserch"],	
+				"quote": "'Why are you so hard on me?' - Space Bozo"
+			},
+			{
+				"name": "Improved Farming",
+				"row": 4,
+				"uniques": ["[+1 Food] from every [Farming]",
+							"[+1 Food] from every [Farm]"],				
+				"prerequisites": ["Portal reaserch",],
+				"quote": "'More food for us all' - Spaceman"
+			},
+			{
+				"name": "Improved Industry",
+				"row": 5,
+				"uniques": ["[+1 Production] from every [Industry]",],	
+				"prerequisites": ["Improved Production",],
+				"quote": "'Lets raise our Industry to new hights!' - Engineer"
+			},
+			{
+				"name": "Improved Bombing"
+				"row": 6,
+				"uniques": ["[+50]% weight to this choice for AI decisions",],	
+				"prerequisites": ["The Cultural Annex"], 
+				"quote": "'Our smallcraft need a technological edge.' - Engineer"
+			},
+			{
+				"name": "Improved Educational Institutions"
+				"row": 7,
+				"uniques": ["[+1 Culture, +1 Science] from every [Educational Institution]"],			
+				"prerequisites": ["Appealing Starforts"], 
+				"quote": "'We need to teach the new generation to be better than the ones who came before.' - Philosopher"
+			},
+			{
+				"name": "The Podcaster Palace"
+				"row": 8,	
+				"prerequisites": ["Appealing Starforts"], 
+				"quote": "'A giant Building built to house the greatest podcasters across the nation!' - Spaceman"
+			},
+		] 
+	},	
+	{
+		"columnNumber": 42,
+		"era": "Improvement Era",
+		"techCost": 4200,
+		"buildingCost": 710,
+		"wonderCost": 1420,
+		"techs": [
+			{
+				"name": "Energy Fields",
+				"row": 3,
+				"uniques": ["[+33]% weight to this choice for AI decisions"],		
+				"prerequisites": [ "Super Sturdy Constructions",],
+				"quote": "'This must remain unknowable to all.' - Spaceman"
+			},
+			{
+				"name": "Exotics",
+				"row": 4,
+				"uniques": ["[+1 Production, +1 Science, +1 Faith] from every [Exotic]",],				
+				"prerequisites": ["Improved Farming",],
+				"quote": "'More food for us all' - Spaceman"
+			},
+			{
+				"name": "Industrial Might",
+				"row": 5,
+				"uniques": ["[+100]% weight to this choice for AI decisions",
+							"[+1 Production, +1 Gold] from every [Industry]",
+							"[+1 Production] from every [Computers]",
+							"[+1 Production] from every [Farming]",
+							"[+1 Production] from every specialist [in all cities]"],	
+				"prerequisites": ["Improved Farming","Improved Industry","Improved Bombing"],
+				"quote": "'It is time we show the world what we Engineers can do!' - Engineer"
+			},
+			{
+				"name": "Little Improvements"
+				"row": 6,
+				"uniques": ["[+66]% weight to this choice for AI decisions",],	
+				"prerequisites": ["Improved Bombing","Improved Educational Institutions"], 
+				"quote": "'Our smallcraft need a technological edge.' - Engineer"
+			},
+			{
+				"name": "Stategists & Generals"
+				"row": 7,			
+				"prerequisites": ["Improved Educational Institutions"], 
+				"quote": "'We need to teach the new generation to be better than the ones who came before.' - Philosopher"
+			},
+			{
+				"name": "IPBM's 3"
+				"row": 8,	
+				"prerequisites": ["The Podcaster Palace"], 
+				"quote": "'A giant Building built to house the greatest podcasters across the nation!' - Spaceman"
+			},
+			{
+				"name": "productive Podcasts"
+				"row": 9,	
+				"uniques": ["[+1 Production] from every [Podcasts]"],
+				"prerequisites": ["The Podcaster Palace"], 
+				"quote": "'A giant Building built to house the greatest podcasters across the nation!' - Spaceman"
+			},
+		] 
 	},		
+			/*
+
+			*/
 ]
 
 //News

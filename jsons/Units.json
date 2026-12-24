@@ -481,10 +481,28 @@
 		"range": 5,
 		"cost": 250,
 		"requiredTech": "Bomber Enhancements",
+		"obsoleteTech": "Improved Bombing",
+		"upgradesTo": "Stratobomber",
 		"uniques": [//Type
 					"Solo"
 					//Alternate Upgrades:
 					"Can upgrade to [Starbomber Wing]"
+					],
+		"attackSound": "machinegun" //Will change
+	},
+	{
+		"name": "Stratobomber",
+		"unitType": "Starbomber", 
+		"movement": 1,
+		"strength": 80,
+		"rangedStrength": 150,
+		"range": 6,
+		"cost": 270,
+		"requiredTech": "Improved Bombing",
+		"uniques": [//Type
+					"Solo"
+					//Alternate Upgrades:
+					"Can upgrade to [Stratobomber Wing]"
 					],
 		"attackSound": "machinegun" //Will change
 	},
@@ -530,12 +548,27 @@
 		"range": 5,
 		"cost": 650,
 		"requiredTech": "Bomber Enhancements",
+		"obsoleteTech": "Improved Bombing",
+		"upgradesTo": "Stratobomber Wing",
 		"uniques": [//Type
 					"Swarm"
 					],
 		"attackSound": "machinegun" //Will change
 	},	
-
+	{
+		"name": "Stratobomber Wing",
+		"unitType": "Starbomber", 
+		"movement": 1,
+		"strength": 125,
+		"rangedStrength": 300,
+		"range": 6,
+		"cost": 700,
+		"requiredTech": "Improved Bombing",
+		"uniques": [//Type
+					"Swarm"
+					],
+		"attackSound": "machinegun" //Will change
+	},
 	
 	
 	
@@ -2471,6 +2504,38 @@
 		"uniques": ["[+33]% Strength <vs cities>", "Consumes [3] [Iron]", "Consumes [1] [Helium 3]", "Requires at least [7] population"],
 		"attackSound": "shot"
 	},
+	//New line
+	/*
+	{
+		"name": "Gas Crosser", //Star Passers?
+		"unitType": "Battle Cruiser",
+		"movement": 2,
+		"strength": 200,
+		"cost": 365,
+		"requiredResource": "Silicon",
+		"requiredTech": "Gas Crossers",
+		"uniques": ["Gas Crossing" //This feature is impossible with how the game currently works thus has been abandond.
+					"Land units may cross [Gas Giant] tiles after the first [] is earned <for [Gas Crossing] units>",
+					"Land units may cross [Frost Giant] tiles after the first [] is earned <for [Gas Crossing] units>"
+					"[+33]% Strength <vs cities>", "Consumes [3] [Iron]", "Requires at least [7] population"],
+		"promotions": ["Targeted Assault",],	
+		"attackSound": "shot"
+	},	*/
+	{
+		"name": "Sturdon",
+		"unitType": "Battle Cruiser",
+		"movement": 2,
+		"strength": 200,
+		"cost": 365,
+		"requiredResource": "Silicon",
+		"requiredTech": "Super Sturdy Constructions"
+		"uniques": ["[+33]% Strength <vs cities>", "Consumes [3] [Iron]", "Requires at least [7] population",  ], 
+		//"[This Unit] gains the [Shock I] promotion <after discovering [Energy Fields]>"
+		"promotions": ["Targeted Assault",],	
+		"attackSound": "shot"
+	},	
+	
+	
 	
 	
 	//Battleships
@@ -3085,10 +3150,23 @@
 		"range": 9,
 		"cost": 150,
 		"requiredTech": "Crude Missile technology",
+		"obsoleteTech": "IPBM's 3",
+		"upgradesTo": "Rugged Interplanetary Ballistic Missile", 
 		"uniques": ["[+500]% Strength <vs cities>", "Damage taken from interception reduced by [50]%", "[-25]% maintenance costs"],
 		"attackSound": "machinegun" //will change
 	},
-
+	{
+		"name": "Rugged Interplanetary Ballistic Missile",
+		"unitType": "IPBM",
+		"movement": 1,
+		"strength": 100,
+		"rangedStrength": 100,
+		"range": 10,
+		"cost": 175,
+		"requiredTech": "IPBM's 3",
+		"uniques": ["[+500]% Strength <vs cities>", "Damage taken from interception reduced by [50]%", "[-25]% maintenance costs"],
+		"attackSound": "machinegun" //will change
+	},
 
 
 
@@ -3172,8 +3250,22 @@
 	
 	
 	
-	
-	
+	//War
+	{
+		"name": "Great General",
+		"unitType": "Civilian",
+		"uniques": [
+            "[+15]% Strength bonus for [Military] units within [2] tiles",
+            "Can instantly construct a [Citadel] improvement <by consuming this unit>",
+			"Can be earned through combat <for [Land] units>",
+			"Only available <after adopting [Military Tradition]>",
+			"Only available <after discovering [Stategists & Generals]>",
+        //    "Is part of Great Person group [General]",
+		//     "[This Unit] gets a name from the [General] group",
+		//	"Great Person - [War]", 
+			"Unbuildable", "Uncapturable"],
+		"movement": 3
+	},
 	
 	
 	

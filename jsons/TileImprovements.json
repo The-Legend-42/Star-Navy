@@ -18,6 +18,7 @@
 		"turnsToBuild": 7,
 		"techRequired": "Planetary Minning",
 		"uniques": ["Planetoid Improvement", "Mines"
+					"[+2 Production] <after discovering [Little Improvements]>",
 					"Pillaging this improvement yields approximately [+20 Gold]"],
 		"shortcutKey": "M"
 	},
@@ -31,6 +32,7 @@
 		"uniques": [
 					//"Can only be built on tiles adjacent to fresh water",
 					"Planetoid Improvement"
+					"[+2 Food] <after discovering [Little Improvements]>",
 					"Pillaging this improvement yields approximately [+28 Gold]"],
 		"shortcutKey": "F"
 	},
@@ -44,6 +46,7 @@
 					//"Can only be built on tiles adjacent to fresh water",
 					"Aquatic Improvement"
 					"Planetoid Improvement"
+					"[+2 Culture, +1 Food] <after discovering [Little Improvements]>",
 					"Pillaging this improvement yields approximately [+28 Gold]"],
 		"shortcutKey": "F"
 	},
@@ -72,6 +75,7 @@
 		"uniques": ["Mines"
 					"Aquatic Improvement",
 					"Planetoid Improvement",
+					"[+2 Production] <after discovering [Little Improvements]>",
 					"Pillaging this improvement yields approximately [+35 Gold]",
 					],
 		"shortcutKey": "M"
@@ -83,6 +87,7 @@
 		"faith": 4,
 		"techRequired": "Space Sanctities",
 		"uniques": ["Planetoid Improvement",
+					"[+2 Faith] <after discovering [Little Improvements]>",
 					"Pillaging this improvement yields approximately [+40 Gold]"],
 		"shortcutKey": "R"
 	},	
@@ -104,7 +109,11 @@
 		"culture": 1,
 		"techRequired": "Space Structures",
 		"uniques": ["Void Improvement",
-					"Can be built outside your borders", "Gives a defensive bonus of [50]%", "[1] Sight"], //"[1] Sight"
+					"Can be built outside your borders", 
+					"[+1 Culture] <after discovering [Little Improvements]>",
+					"Gives a defensive bonus of [50]% <before discovering [Little Improvements]>", 
+					"Gives a defensive bonus of [55]% <after discovering [Little Improvements]>", 
+					"[1] Sight"], //"[1] Sight"
 		"shortcutKey": "O"
 	},
 	{
@@ -114,7 +123,8 @@
 		"turnsToBuild": 20,
 		"uniques": [
 			"Starforts"
-			"Great Improvement",			
+			"Great Improvement",	
+			"[+1 Culture, +1 Production] <after discovering [Little Improvements]>",		
 			"Costs [1] [Gold] per turn"
 			"Gives a defensive bonus of [85]%", "[1] Sight"
 			"Can be built just outside your borders",			
@@ -131,7 +141,8 @@
 		"turnsToBuild": 25,
 		"uniques": [
 			"Starforts"
-			"Great Improvement",			
+			"Great Improvement",	
+			"[+2 Culture, +2 Production] <after discovering [Little Improvements]>",			
 			"Costs [2] [Gold] per turn"
 			"Gives a defensive bonus of [100]%", "[1] Sight"
 			"Can be built just outside your borders",			
@@ -150,6 +161,7 @@
 		"turnsToBuild": 10,
 		"techRequired": "Space Structures",
 		"uniques": ["Void Improvement",
+					"[+1 Food] <after discovering [Little Improvements]>",	
 					"Pillaging this improvement yields approximately [+30 Gold]"],
 		"shortcutKey": "F"
 	},
@@ -160,6 +172,7 @@
 		"turnsToBuild": 10,
 		"techRequired": "Space Structures",
 		"uniques": ["Void Improvement",
+					"[+2 Gold] <after discovering [Little Improvements]>",	
 					"Can be built outside your borders", "Pillaging this improvement yields approximately [+45 Gold]", "[1] Sight"],
 		"shortcutKey": "T"
 	},
@@ -169,8 +182,11 @@
 		"turnsToBuild": 10,
 		"techRequired": "Early Warning",
 		"uniques": ["Void Improvement",
-					"Gives a defensive bonus of [10]%",
-					"Can be built outside your borders", "Pillaging this improvement yields approximately [+25 Gold]", "[3] Sight"],
+					"Gives a defensive bonus of [10]% <before discovering [Little Improvements]>",
+					"Gives a defensive bonus of [15]% <after discovering [Little Improvements]>", 
+					"[3] Sight <before discovering [Little Improvements]>",
+					"[4] Sight <before after [Little Improvements]>",
+					"Can be built outside your borders", "Pillaging this improvement yields approximately [+25 Gold]", ],
 		"shortcutKey": "O"
 	},
 	{
@@ -180,6 +196,7 @@
 		"faith": 2,
 		"techRequired": "Space Sanctities",
 		"uniques": ["Void Improvement",
+					"[+1 Faith] <after discovering [Little Improvements]>",
 					"Gives a defensive bonus of [5]%",
 					"Pillaging this improvement yields approximately [+20 Gold]"],
 		"shortcutKey": "R"
@@ -202,7 +219,8 @@
 		"uniques": ["Void Improvement"
 					"Planetoid Improvement",
 		            "Will not be replaced by automated units"
-					"Costs [1] [Gold] per turn"
+					"Costs [1] [Gold] per turn <before discovering [Little Improvements]>"
+					"[+1 Science] <after discovering [Little Improvements]>",	
 					"Pillaging this improvement yields approximately [+50 Gold]"],
 		"shortcutKey": "P"
 	},
@@ -260,7 +278,12 @@
 	{
 		"name": "Prinkellop Nest",
 		"terrainsCanBeBuiltOn": ["Asteroid Field"],
-		"uniques": ["Unpillagable", "Unbuildable", "Excluded from map editor", "Marks a barbarian camp",  "Free [Senserbeast] appears <every [3] turns>","Free [Great Void Worm] appears <every [7] turns>","Free [Prinkellops] appears <every [15] turns>"],
+		"uniques": ["Unpillagable", 
+					"Unbuildable <for [Major] Civilizations>", 
+					"Unbuildable <for [City-States] Civilizations>", 
+					"Excluded from map editor", "Marks a barbarian camp",  
+					//units
+					"Free [Senserbeast] appears <every [3] turns>","Free [Great Void Worm] appears <every [7] turns>","Free [Prinkellops] appears <every [15] turns>"],
 	},	
 	///
 	
