@@ -93,7 +93,7 @@
         "unitType": "Civilian",
         "movement": 5,
 		"cost": 100,
-        "uniques": ["Can build [Void Improvement] improvements on tiles","Can build [Planetoid Improvement] improvements on tiles","Automation is a primary action", "[-1] Sight",],
+        "uniques": ["Can build [Void Improvement] improvements on tiles","Can build [Planetoid Improvement] improvements on tiles","Automation is a primary action", "[-1] Sight", "[+1] Movement <after discovering [Lighter Engines]>"],
 		"requiredTech": "Civilian Drones",	
     },
 	{
@@ -273,6 +273,7 @@
 		"requiredTech": "Increased Starfighter Speed",
 		"uniques": [//Combat
 					"[35]% chance to intercept air attacks",
+					"[+5] Strength <after discovering [Lighter Engines]>"
 					//Type
 					"Solo",
 					//Alternate Upgrades:
@@ -371,6 +372,7 @@
 		"requiredTech": "Increased Starfighter Speed",
 		"uniques": [//Combat
 					"[65]% chance to intercept air attacks",
+					"[+10] Strength <after discovering [Lighter Engines]>"
 					//Type
 					"Swarm",
 					],
@@ -388,7 +390,9 @@
 		"cost": 100,
 		"requiredTech": "Drones",
 		"uniques": [//Combat
-					"[25]% chance to intercept air attacks",
+					"[25]% chance to intercept air attacks",					
+					"[+1] Range <after discovering [Lighter Engines]>"
+					"[+10] Strength <after discovering [Lighter Engines]>"
 					//Type
 					"Solo",
 					//Alternate Upgrades:
@@ -396,6 +400,32 @@
 					],
 		"attackSound": "machinegun"
 	},
+	{
+		"name": "Bumble Bee",
+		"unitType": "Dronefighter",
+        "replaces": "Dronefighter", 
+		"uniqueTo": "Præther",
+		"movement": 1,
+		"strength": 50,
+		"rangedStrength": 50,
+		"range": 5,
+		"interceptRange": 5,
+		"cost": 150,
+		"requiredTech": "Drones",
+		"uniques": [//Combat
+					"[50]% chance to intercept air attacks",
+					"[+50]% Strength <vs [Wounded] units>",
+					"[+1] Range <after discovering [Lighter Engines]>"
+					"[+15] Strength <after discovering [Lighter Engines]>"
+					//Type
+					"Solo",
+					//Alternate Upgrades:
+					"Can upgrade to [Dronefighter Swarm]",
+					"Can upgrade to [Expanded Dronefighter Swarm]"
+					],
+		"promotions": ["Expanded Radar II"], //The Bumble Bee will see
+		"attackSound": "machinegun"
+	},	
 	//Drone Swarms
 	{
 		"name": "Dronefighter Swarm",
@@ -410,6 +440,8 @@
 		"uniques": [//Combat
 					"[35]% chance to intercept air attacks",
 					"[+20]% Strength <vs [Solo] units>",
+					"[+1] Range <after discovering [Lighter Engines]>"
+					"[+20] Strength <after discovering [Lighter Engines]>"
 					//upgrade
 					"Can upgrade to [Expanded Dronefighter Swarm]"
 					//Type
@@ -430,6 +462,8 @@
 		"uniques": [//Combat
 					"[38]% chance to intercept air attacks",
 					"[+22]% Strength <vs [Solo] units>",
+					"[+1] Range <after discovering [Lighter Engines]>"
+					"[+30] Strength <after discovering [Lighter Engines]>"
 					//Type
 					"Solo"
 					],
@@ -503,6 +537,8 @@
 					"Solo"
 					//Alternate Upgrades:
 					"Can upgrade to [Stratobomber Wing]"
+					//Combat
+					"[+5] Strength <after discovering [Lighter Engines]>"
 					],
 		"attackSound": "machinegun" //Will change
 	},
@@ -566,6 +602,8 @@
 		"requiredTech": "Improved Bombing",
 		"uniques": [//Type
 					"Swarm"
+					//Combat
+					"[+10] Strength <after discovering [Lighter Engines]>"
 					],
 		"attackSound": "machinegun" //Will change
 	},
@@ -742,6 +780,18 @@
 		"cost": 225,
 		"uniques": ["Can build [Void] improvements on tiles",],	
 		"requiredTech": "Industrial Repair Ships",
+		"obsoleteTech": "Industrial Exotics",
+		"upgradesTo": "Industrial Repair Ship 2",	
+		"attackSound": "shot"
+	},
+	{
+		"name": "Industrial Repair Ship 2",
+		"unitType": "Repair Ship",
+		"movement": 4,
+		"strength": 85,
+		"cost": 155,
+		"uniques": ["Can build [Void] improvements on tiles",],	
+		"requiredTech": "Industrial Exotics",
 		"attackSound": "shot"
 	},
 	//Suport Ships
@@ -1294,7 +1344,20 @@
 		"uniques": ["Can move after attacking","[1] additional attacks per turn", "Patrol Ship"],
 		"attackSound": "shot"
 	},
-	
+	{
+		"name": "Hunteress",
+		"unitType": "Recon",
+        "replaces": "Fast Patrol Ship", 
+		"uniqueTo": "Præther",
+		"movement": 5,
+		"strength": 20,
+		"cost": 90,
+		"requiredTech": "Fast Warships",
+		"obsoleteTech": "Small Scale Plasmatic Propulsion",
+		"upgradesTo": "Swift Patrol Ship",
+		"uniques": ["Can move after attacking", "[+50]% Strength <vs [Wounded] units>",  "Patrol Ship"],
+		"attackSound": "shot"
+	},	
 	{
 		"name": "NEP Patrol Ship",
 		"unitType": "Recon",
@@ -1450,7 +1513,7 @@
 	},
 	{
 		"name": "Dreadnought Era Darter",
-		"unitType": "Destroyer",
+		"unitType": "Corvette",
 		"movement": 7,
 		"strength": 80,
 		"cost": 180,
@@ -2013,6 +2076,8 @@
 		"cost": 242,
 		"requiredResource": "Silicon",
 		"requiredTech": "Improved Torpedo Destroyers",
+		"obsoleteTech": "Early Exotic Era Warships",
+		"upgradesTo": "Bulked Torpedo Destroyer",
 		"uniques": [//Limits
 					"Requires at least [3] population", 
 					//Combat
@@ -2025,6 +2090,30 @@
 					"May Paradrop to [City center] tiles up to [15] tiles away <after discovering [Central Warp Matrix]>",
 					"Can carry [1] [Torpedo] units",
 					"[1] free [Improved Crude Heavy Torpedo] units appear",
+					],
+		"attackSound": "shot"
+
+	},
+	{
+		"name": "Bulked Torpedo Destroyer",
+		"unitType": "Destroyer",
+		"movement": 5,
+		"strength": 140,
+		"interceptRange": 1,
+		"cost": 260,
+		"requiredResource": "Silicon",
+		"requiredTech": "Early Exotic Era Warships",
+		"uniques": [//Limits
+					"Requires at least [3] population", 
+					//Combat
+					"[+25]% Strength <vs cities>", 
+					"[45]% chance to intercept air attacks",
+					"[+50]% Strength <vs [Smallcraft] units>",
+					//Other
+					"May Paradrop to [Exit Portal] tiles up to [15] tiles away",
+					"May Paradrop to [City center] tiles up to [15] tiles away",
+					"Can carry [1] [Torpedo] units",
+					"[1] free [Tracking Torpedo] units appear",
 					],
 		"attackSound": "shot"
 
@@ -2048,7 +2137,30 @@
 					"Psychic Unit"],
 		"promotions": ["Psychic"],		
 		"attackSound": "shot",
-	},	
+	},
+	{ 
+		"name": "Psycron",
+		"unitType": "Destroyer",
+        "replaces": "Psychic Destroyer",
+		"uniqueTo": "Zoic Dominion",
+		"movement": 4,
+		"interceptRange": 1,
+		"strength": 144,
+		"cost": 550,
+		"requiredTech": "Psychic Utilization",
+		"uniques": ["[+3] Sight",
+					"Can move after attacking", 
+					"[2] additional attacks per turn",
+					"[+20]% to Flank Attack bonuses", 
+					"[33]% chance to intercept air attacks",
+					//How to get
+					"Unbuildable","Can be purchased for [0] [Faith] [in all cities]" //Stopgap solution
+					"Costs [700] [Consolidated Psychic Energy]"					
+					//what it is
+					"Psychic Unit", "Bio-Ship"],
+		"promotions": ["Psychic", "Void Native", "Bio Armour"],
+		"attackSound": "shot"
+	},
 	//Smaller faster cheeper Cruisers
 	{
 		"name": "Simple Light cruiser",
@@ -2204,6 +2316,8 @@
 		"cost": 250,
 		"requiredResource": "Iron",
 		"requiredTech": "Dreadnought Era Warships",
+		"obsoleteTech": "Early Exotic Era Warships",
+		"upgradesTo": "Torpedo Bludgeoner",	
 		"uniques": [
 					//Upgrades
 					"Can upgrade to [Little Dreadnought]"
@@ -2216,6 +2330,25 @@
 					],
 		"attackSound": "shot"
 	},	
+	{
+		"name": "Torpedo Bludgeoner",
+		"unitType": "Light cruiser",
+		"movement": 5,
+		"strength": 165,
+		"cost": 320,
+		"requiredResource": "Iron",
+		"requiredTech": "Early Exotic Era Warships",
+		"uniques": [
+					//General
+					"[+25]% Strength <vs cities>", "Requires at least [3] population", 
+					//Torpedoes
+					"Can carry [2] [Torpedo] units",
+					//Warp
+					"May Paradrop to [Exit Portal] tiles up to [15] tiles away",
+					"May Paradrop to [City center] tiles up to [15] tiles away",	
+					],
+		"attackSound": "shot"
+	},
 	//The standard Cruisers	
 	{
 		"name": "Simple cruiser",
@@ -2358,12 +2491,42 @@
 		"cost": 384,
 		"requiredResource": "Ethelium",
 		"requiredTech": "Plasot Plates",
+		"obsoleteTech": "Exotic Energy Shields",
+		"upgradesTo": "Psy-Metal Cruiser",
 		"uniques": [
+				"Can upgrade to [Sturdon]","Can upgrade to [Torpedo Bludgeoner]"
 				//Combat
 				"[+25]% Strength <vs cities>", "[30]% chance to intercept air attacks", "[+14]% Strength <vs [Swarm] units>", "Can move after attacking",
 				//Production
 				"Consumes [3] [Iron]", "Requires at least [4] population"],
 		"attackSound": "shot"
+	},
+	{
+		"name": "Psy-Metal Cruiser",
+		"unitType": "Cruiser",
+		"movement": 3,
+		"strength": 190,
+		"cost": 360,
+		"requiredResource": "Ethelium",
+		"requiredTech": "Exotic Energy Shields",
+		"uniques": [
+				//Combat
+				"[+30]% Strength <vs cities>", "[33]% chance to intercept air attacks", "[+15]% Strength <vs [Swarm] units>", "Can move after attacking",
+				//Production
+				"Psy-metal", "Costs [50] [Consolidated Psychic Energy]", "Requires at least [4] population"],
+		"attackSound": "shot"
+	},
+	{
+		"name": "Psychic Wideplate Super Slicer",
+		"unitType": "Space Laser",
+		"movement": 2,
+		"strength": 36,
+        "range": 2,
+		"rangedStrength": 300,
+		"cost": 200,
+		"requiredTech": "Psychic Wideplate Super Slicers",
+		"uniques": [],	
+		"attackSound": "shot"	//Will change
 	},
 	 //Heavy Cruiser: A Bulkier Form of Crusier
 	{
@@ -2605,7 +2768,7 @@
 	},
 	{
 		"name": "Birgian Battleship",
-		"unitType": "Destroyer",
+		"unitType": "Battleship",
         "replaces": "Ethelium Battleship",
 		"uniqueTo": "New Dawn Federation",
 		"movement": 2,
@@ -2823,6 +2986,8 @@
 		"cost": 1200,
 		"requiredResource": "Ethelium",
 		"requiredTech": "Plasot Plates",
+		"obsoleteTech": "Industrial Exotics",
+		"upgradesTo": "Psy-metal Dreadnought",
 		"uniques": [
 				//production
 				"Consumes [8] [Iron]", "Requires at least [15] population" , 
@@ -2849,10 +3014,34 @@
 				//production
 				"Consumes [7] [Iron]", "Requires at least [15] population" , 
 				//combat
-				"[+40]% Strength <vs cities>", "[14]% chance to intercept air attacks", "[+15]% Strength <vs [Swarm] units>",],
+				"[+40]% Strength <vs cities>", "[14]% chance to intercept air attacks", "[+15]% Strength <vs [Swarm] units>",
+				//other
+				"Can upgrade to [Psy-metal Dreadnought]"		
+				],
 		"promotions": ["Basic Active Defence Systems","Artillery Adjustments I","Additional Hangar I"],
 		"attackSound": "shot"
 	}, 
+	{ 
+		"name": "Psy-metal Dreadnought",
+		"unitType": "Dreadnought",
+		"movement": 2,
+        "range": 3,
+		"interceptRange": 2,
+		"rangedStrength": 293,
+		"strength": 285,
+		"cost": 1250,
+		"requiredResource": "Ethelium",
+		"requiredTech": "Industrial Exotics",
+		"uniques": [
+				"Psy-metal", 
+				//production
+				"Costs [1500] [Consolidated Psychic Energy]", "Consumes [7] [Iron]", "Requires at least [15] population" , 
+				//combat
+				"[+40]% Strength <vs cities>", "[14]% chance to intercept air attacks", "[+15]% Strength <vs [Swarm] units>",
+				],
+		"promotions": ["Basic Active Defence Systems", "Expanded Radar I"],
+		"attackSound": "shot"
+	}, 	
 	//The First Carrier line //                            
 	{
 		"name": "Primitive Carrier",
@@ -3050,8 +3239,28 @@
 
 
 	//Missles rockets and the like
-	
-	//Torpedo
+	//Medium Torpedo
+		{
+		"name": "Tracking Torpedo",
+		"unitType": "Medium Torpedo",
+		"movement": 1,
+		"strength": 40,
+		"rangedStrength": 40,
+		"range": 4,
+		"cost": 60,
+		"requiredTech": "Early Exotic Era Warships",
+		"uniques": [ "Can upgrade to [Tracking Heavy Torpedo]"
+					"[+400]% Strength <vs [Battleship] units>",	
+					"[+350]% Strength <vs [Dreadnought] units>",
+					"[+300]% Strength <vs [Carrier] units>",
+					"[+250]% Strength <vs [Cruisers] units>",
+					"[+250]% Strength <vs [Destroyer] units>",
+					"Damage taken from interception reduced by [50]%", 
+					"[-75]% maintenance costs"],
+		"attackSound": "machinegun" //will change
+	},			
+		
+	//Heavy Torpedo
 	
 		{
 		"name": "Simple Heavy Torpedo",
@@ -3067,7 +3276,7 @@
 		"uniques": ["[+250]% Strength <vs [Dreadnought] units>",
 					"[+500]% Strength <vs [Battleship] units>",
 					"[+400]% Strength <vs [Carrier] units>",
-					"[+350]% Strength <vs [Cruiser] units>",
+					"[+350]% Strength <vs [Cruisers] units>",
 					"Damage taken from interception reduced by [50]%", 
 					"[-75]% maintenance costs"],
 		"attackSound": "machinegun" //will change
@@ -3087,7 +3296,7 @@
 					"[+500]% Strength <vs [Battleship] units>",	
 					"[+450]% Strength <vs [Dreadnought] units>",
 					"[+400]% Strength <vs [Carrier] units>",
-					"[+350]% Strength <vs [Cruiser] units>",
+					"[+350]% Strength <vs [Cruisers] units>",
 					"Damage taken from interception reduced by [50]%", 
 					"[-75]% maintenance costs"],
 		"attackSound": "machinegun" //will change
@@ -3101,16 +3310,35 @@
 		"range": 4,
 		"cost": 80,
 		"requiredTech": "Improved Torpedo Destroyers",
+		"obsoleteTech": "Early Exotic Era Warships",
+		"upgradesTo": "Tracking Heavy Torpedo", 
 		"uniques": [
 					"[+500]% Strength <vs [Battleship] units>",	
 					"[+450]% Strength <vs [Dreadnought] units>",
 					"[+400]% Strength <vs [Carrier] units>",
-					"[+350]% Strength <vs [Cruiser] units>",
+					"[+350]% Strength <vs [Cruisers] units>",
 					"Damage taken from interception reduced by [50]%", 
 					"[-75]% maintenance costs"],
 		"attackSound": "machinegun" //will change
 	},	
-	
+	{
+		"name": "Tracking Heavy Torpedo",
+		"unitType": "Heavy Torpedo",
+		"movement": 1,
+		"strength": 50,
+		"rangedStrength": 40,
+		"range": 5,
+		"cost": 100,
+		"requiredTech": "Early Exotic Era Warships",
+		"uniques": [
+					"[+550]% Strength <vs [Battleship] units>",	
+					"[+500]% Strength <vs [Dreadnought] units>",
+					"[+450]% Strength <vs [Carrier] units>",
+					"[+400]% Strength <vs [Cruisers] units>",
+					"Damage taken from interception reduced by [50]%", 
+					"[-75]% maintenance costs"],
+		"attackSound": "machinegun" //will change
+	},		
 	
 	//IBPM
 	{
@@ -3259,7 +3487,7 @@
             "Can instantly construct a [Citadel] improvement <by consuming this unit>",
 			"Can be earned through combat <for [Land] units>",
 			"Only available <after adopting [Military Tradition]>",
-			"Only available <after discovering [Stategists & Generals]>",
+			"Only available <after discovering [Strategists & Generals]>",
         //    "Is part of Great Person group [General]",
 		//     "[This Unit] gets a name from the [General] group",
 		//	"Great Person - [War]", 
@@ -3434,7 +3662,10 @@
 		"upgradesTo": "Great Void Worm",
         "uniques": ["[-1] Sight",
 					"Can upgrade to [Tricklettot] <after discovering [Battle Cruisers]>",
-					"Can upgrade to [Dasher] <after discovering [Trade Centers]>",]
+					"Can upgrade to [Dasher] <after discovering [Trade Centers]>",
+					"Can upgrade to [Void Singer] <after discovering [Food Specialists]>",
+			//		"Can upgrade to [Void Singer] <after discovering [Food Specialists]>",						
+					]
 		"promotions": ["Void Native"],	
 		"attackSound": "shot"
 	},
@@ -3495,8 +3726,9 @@
 		"strength": 35,
 		"cost": 140,
 		"requiredTech": "Larger Repair Ships",
-	//	"obsoleteTech": "Larger Warships",
-        "uniques": ["[-1] Sight",]
+		"obsoleteTech": "Support Ships",
+		"upgradesTo": "Snacher",	
+        "uniques": ["[-1] Sight", "Can upgrade to [Void Worm General] <after discovering [Ethelium Battleships]>",]
 		"promotions": ["Void Native"],	
 		"attackSound": "shot"
 	},
@@ -3510,7 +3742,9 @@
 		"cost": 200,
 		"requiredTech": "Large Scale Plasmatic Propulsion",
 	//	"obsoleteTech": "Long Range Radar Systems",
-		"uniques": ["Can move after attacking","Can instantly construct a [Prinkellop Nest] improvement <for all movement> <upon turn start> <with [80] priority>", ],
+		"uniques": ["Can move after attacking",
+					"Can instantly construct a [Prinkellop Nest] improvement <for all movement> <upon turn start> <with [80] priority>", 
+					"[This Unit] gains the [Sneaky One] status for [10] turn(s) <upon entering a new era>",],
 		"promotions": ["Void Native", "Targeted Assault",],	
 		"attackSound": "shot"
 	},
@@ -3524,7 +3758,7 @@
 		"cost": 140,
 		"requiredTech": "Electronic Dischargers",
 	//	"obsoleteTech": "Long Range Radar Systems",	
-		"uniques": ["[+2] Sight", "Can move after attacking",],
+		"uniques": ["[+2] Sight", "Can move after attacking", "[This Unit] gains the [Sneaky One] status for [3] turn(s) <upon entering a new era>",],
 		"promotions": ["Void Native","Harasser"],		
 		"attackSound": "shot"
 	},
@@ -3538,12 +3772,56 @@
 		"cost": 300,
 		"requiredTech": "Ethelium Research",
 	//	"obsoleteTech": "Large Scale Plasmatic Propulsion",
-        "uniques": ["Can move after attacking","[+20]% Strength <when defending>"]
+        "uniques": ["Can move after attacking","[+20]% Strength <when defending>", "Can upgrade to [Void Worm General] <after discovering [Ethelium Battleships]>",]
 		"promotions": ["Void Native", "Thick Skin I",]
 		"attackSound": "shot"
 	},
-	
+	{
+		"name": "Void Worm General",
+		"unitType": "Space Monster",
+		"uniqueTo": "Barbarians",
+		"replaces": "Ethelium Battleship",
+		"movement": 2,
+		"strength": 75,
+		"cost": 335,
+		"requiredTech": "Ethelium Battleships",
+	//	"obsoleteTech": "Large Scale Plasmatic Propulsion",
+        "uniques":  [
+			"[+25]% Strength bonus for [Void Beast] units within [1] tiles",
+			"[4] free [Void Worm] units appear",
+			"Can be earned through combat <for [Void Beast] units>",
+			"Unbuildable",			
+			]
+		"promotions": ["Void Native", "Sneaky One"]
+		"attackSound": "shot"
+	},
+	{
+		"name": "Snacher",
+		"unitType": "Void Beast",
+		"uniqueTo": "Barbarians",
+		"replaces": "Ethelium Destroyer",
+		"movement": 4,
+		"strength": 50,
+		"cost": 220,
+		"requiredTech": "Ethelium Wideplates",
+	//	"obsoleteTech": "Larger Warships",
+        "uniques": ["[-1] Sight",]
+		"promotions": ["Void Native", "Mobility I"],	
+		"attackSound": "shot"
+	},
 
-
+	{
+		"name": "Ethelium Destroyer",
+		"unitType": "Destroyer",
+		"movement": 4,
+		"strength": 65,
+		"cost": 185,
+		"requiredResource": "Ethelium",
+		"requiredTech": "Ethelium Wideplates",
+		"obsoleteTech": "Carrier Era Warships",
+		"upgradesTo": "Improved Ethelium Destroyer",
+		"uniques": ["[+35]% Strength <vs cities>", "Requires at least [3] population"],
+		"attackSound": "shot"
+	},	
 	//Starbug
 ]

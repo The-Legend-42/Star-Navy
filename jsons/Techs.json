@@ -155,7 +155,7 @@
 				"name": "Water Conversion",
 				"row": 7,
 				"prerequisites": ["Asteroid Processing"],
-				"uniques": ["[+1 Food] from [Space Ice] tiles [in all cities]", "[1] free [Simple Mining Ship] units appear"],
+				"uniques": ["[+1 Food] from [Space Ice] tiles [in all cities]", "[1] free [Simple Mining Ship] units appear <before the [Exotic Era]>"],
 				"quote": "'Water is the essence of life' - Spaceman"
 			},
 			{
@@ -689,7 +689,7 @@
 				"name": "Mass Production Cruisers",
 				"row": 7,
 				"prerequisites": ["Verticy Speed Systems", "Starforts",],	
-				"uniques": ["[1] free [Mass Production Light Cruiser] units appear"],
+				"uniques": ["[1] free [Mass Production Light Cruiser] units appear <before the [Exotic Era]>"],
 				"quote": "'Maintaing high quality for each Production on a massive scale' - Engineer"
 			},
 			
@@ -1396,7 +1396,7 @@
 				"name": "Psychic warships",
 				"row": 2,
 				"prerequisites": ["Psychic reactive Tecnology","Solar Cannons"],				
-	            "uniques": ["Only available <if [Psychic worship hall] is constructed>", "Only available <if [Psychic reaserch Center] is constructed>", "[1] free [Psychic Corvette] units appear"],		
+	            "uniques": ["Only available <if [Psychic worship hall] is constructed>", "Only available <if [Psychic reaserch Center] is constructed>", "[1] free [Psychic Corvette] units appear  <before the [Exotic Era]>"],		
 				"quote": "'Psychic warships! Our devotion, now manifested!' - Holy Two"
 			},
 			{
@@ -2116,9 +2116,10 @@
 			{
 				"name": "Exotics",
 				"row": 4,
-				"uniques": ["[+1 Production, +1 Science, +1 Faith] from every [Exotic]",],				
+				"uniques": ["[+1 Production, +1 Science, +1 Faith] from every [Exotic]",
+							"[+50]% weight to this choice for AI decisions",],				
 				"prerequisites": ["Improved Farming",],
-				"quote": "'More food for us all' - Spaceman"
+				"quote": "'These exotics are so strange, should we try to put them to use?' - Spaceman"
 			},
 			{
 				"name": "Industrial Might",
@@ -2136,10 +2137,10 @@
 				"row": 6,
 				"uniques": ["[+66]% weight to this choice for AI decisions",],	
 				"prerequisites": ["Improved Bombing","Improved Educational Institutions"], 
-				"quote": "'Our smallcraft need a technological edge.' - Engineer"
+				"quote": "'A lot of small Improvements can make a not so small difference.' - Engineer"
 			},
 			{
-				"name": "Stategists & Generals"
+				"name": "Strategists & Generals"
 				"row": 7,			
 				"prerequisites": ["Improved Educational Institutions"], 
 				"quote": "'We need to teach the new generation to be better than the ones who came before.' - Philosopher"
@@ -2151,20 +2152,73 @@
 				"quote": "'A giant Building built to house the greatest podcasters across the nation!' - Spaceman"
 			},
 			{
-				"name": "productive Podcasts"
+				"name": "Productive Podcasts"
 				"row": 9,	
 				"uniques": ["[+1 Production] from every [Podcasts]"],
 				"prerequisites": ["The Podcaster Palace"], 
-				"quote": "'A giant Building built to house the greatest podcasters across the nation!' - Spaceman"
+				"quote": "'podcasters that can make the masses more productive.' - Holy One"
 			},
 		] 
-	},		
-			/*
-
-			*/
+	},
+	
+	{
+		"columnNumber": 43,
+		"era": "Exotic Era",
+		"techCost": 4500,
+		"buildingCost": 720,
+		"wonderCost": 1450,
+		"techs": [
+			{
+				"name": "Exotic Energy Shields",
+				"row": 3,
+				"uniques": ["[+33]% weight to this choice for AI decisions"],		
+				"prerequisites": [ "Energy Fields","Exotics",],
+				"quote": "'This must remain unknowable to all.' - Spaceman"
+			},
+			{
+				"name": "Artificial Exotics",
+				"row": 4,			
+				"prerequisites": ["Exotics",],
+				"quote": "'More food for us all' - Spaceman"
+			},
+			{
+				"name": "Industrial Exotics",
+				"row": 5,
+				"prerequisites": ["Exotics","Industrial Might"],
+				"quote": "'It is time we show the world what we Engineers can do!' - Engineer"
+			},
+			{
+				"name": "Lighter Engines"
+				"row": 6,
+				"prerequisites": ["Little Improvements"], 
+				"quote": "'Our smallcraft need a technological edge.' - Engineer"
+			},
+			{
+				"name": "Early Exotic Era Warships"
+				"row": 7,			
+				"prerequisites": ["Strategists & Generals","IPBM's 3"], 
+				"quote": "'We need to teach the new generation to be better than the ones who came before.' - Philosopher"
+			},
+			{
+				"name": "Exotic Era Wonders"
+				"row": 8,	
+				"prerequisites": ["IPBM's 3"], 
+				"quote": "'A giant Building built to house the greatest podcasters across the nation!' - Spaceman"
+			},
+			{
+				"name": "Discovering Purple Spice"
+				"row": 9,	
+                "uniques": ["[-20]% weight to this choice for AI decisions",],
+				"prerequisites": ["IPBM's 3", "Productive Podcasts",], 
+				"quote": "'When spice is rare the price is right.' - Businessman"
+			},
+		] 
+	},
+	
+			
 ]
 
-//News
+//
 //"[+1 Culture] from [Great Improvement] tiles [in all cities]",
 
 //Cold Industries?

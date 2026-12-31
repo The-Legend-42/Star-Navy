@@ -55,12 +55,19 @@
 	{
         "name": "IPBM", //Interplanetary Ballistic Missile
         "movementType": "Air",
-        "uniques": ["missile", "Self-destructs when attacking", "Unmanned", "Military",]
-    },		
+        "uniques": ["Missile", "Self-destructs when attacking", "Unmanned", "Military",]
+    },	
+	//Torps
+	{
+        "name": "Medium Torpedo", //Anit ship Missile
+        "movementType": "Air",
+        "uniques": ["Missile", "Torpedo", "Self-destructs when attacking", "Unmanned", "Military",]
+    },
+		
 	{
         "name": "Heavy Torpedo", //Anit ship Missile
         "movementType": "Air",
-        "uniques": ["missile", "Torpedo", "Self-destructs when attacking", "Unmanned", "Military",]
+        "uniques": ["Missile", "Torpedo", "Self-destructs when attacking", "Unmanned", "Military",]
     },
 	
 	

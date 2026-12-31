@@ -83,16 +83,44 @@
 	//Fighters
 	{
 		"name": "Sortie",
-		"prerequisites": ["Armor Busting Munitions II","Automation Algorithms II", "Dogfighting II"],
+		"prerequisites": ["Armor Busting Munitions II","Automation Algorithms II", "Dogfighting II", "Operational Range I"],
 		"uniques": [
 					"Only available <after discovering [Increased Starfighter Speed]>",		
-					"[1] extra interceptions may be made per turn", 
+					"[1] extra interceptions may be made per turn",			
 					"[-100]% weight to this choice for AI decisions"],
 		"unitTypes": ["Starfighter", "Dronefighter"], //Drones can't get it yet
        "column": 11,
-        "row": 2
+       "row": 3
 	},
 
+	{ 				//Maybe should move to the Smallcraft section,
+		"name": "Chaser I",
+		"prerequisites": ["Armor Busting Munitions III", "Dogfighting III","Delayed Action Bombs III","Flak Bombs III", "Operational Range I", "Sortie"], //"Automation Algorithms III" isnt a thing so only if drones get something more advanced will they be able to put their standard upgrade here,
+		"uniques": [
+					"Only available <after discovering [Lighter Engines]>",
+					"Only available <after discovering [Strategists & Generals]>", //Two limits
+					"[+1] Range",
+					"[+25]% Strength <vs [Wounded] units> <when attacking>"		
+					"[+50]% weight to this choice for AI decisions"],
+		"unitTypes": ["Starfighter", "Dronefighter", "Starbomber",], 
+		"column": 11,
+        "row": 4
+	},
+	/*
+	{ 			//In the far future when tech gets even more advanced
+		"name": "Chaser II",
+		"prerequisites": ["Armor Busting Munitions III","Automation Algorithms III", "Dogfighting III","Delayed Action Bombs III","Flak Bombs III", "Operational Range I", "Sortie"],
+		"uniques": [
+					"Only available <after discovering [LE BIG NOPE]>",		
+					"[+1] Range",
+					"[+15]% Strength <vs [Wounded] units> <when attacking>"
+					"[+25]% Damage when intercepting"					
+					"[+150]% weight to this choice for AI decisions"],
+		"unitTypes": ["Starfighter", "Dronefighter",], //unavailable to Starbombers
+		"column": 11,
+        "row": 5
+	},
+	*/
 	
 	//Dronefighters
 	{
@@ -110,7 +138,46 @@
         "column": 12,
         "row": 2,
     },	
+	
+	//Smallcraft
+	{
+		"name": "Operational Range I",
+		"prerequisites": ["Armor Busting Munitions I","Automation Algorithms I", "Dogfighting I","Delayed Action Bombs I","Flak Bombs I",],
+		"uniques": [
+					"Only available <after discovering [Increased Starfighter Range]>",
+					"[+2] Range",
+					"[-90]% weight to this choice for AI decisions"],
+		"unitTypes": ["Starfighter", "Dronefighter", "Starbomber",], 
+        "column": 17,
+        "row": 1
+	},
 
+
+	{
+		"name": "Operational Range II",
+		"prerequisites": ["Operational Range I",],
+		"uniques": [
+					"Only available <after discovering [Lighter Engines]>",
+					"[+2] Range",
+					"[-90]% weight to this choice for AI decisions"],
+		"unitTypes": ["Starfighter", "Dronefighter", "Starbomber",], 
+        "column": 17,
+        "row": 2
+	},
+	/*
+	{	//Will be added in a distant future tech
+		"name": "Operational Range III",
+		"prerequisites": ["Operational Range II",],
+		"uniques": [
+					"Only available <after discovering [Somthing far in the future m8]>",	
+					"Only available <after discovering [Nah mate ain't happenin at this moment]>",		
+					"[+2] Range",
+					"[-90]% weight to this choice for AI decisions"],
+		"unitTypes": ["Starfighter", "Dronefighter", "Starbomber",], 
+        "column": 17,
+        "row": 3
+	},
+	*/
 
 
 	//Starbombers
@@ -268,7 +335,7 @@
 	{
 		"name": "Electronic Countermeasures II",
 		"prerequisites": ["Electronic Countermeasures I"],
-		"uniques": ["[+10]% Strength <when defending>","[+10]% Strength <when fighting in [Asteroid Field] tiles>"],
+		"uniques": ["[+10]% Strength <when defending>","[+10]% Strength <when fighting in [Asteroid Field] tiles>","[+10]% Strength <when fighting in [Ring] tiles>"],
 		"unitTypes": ["Recon","Corvette","Frigate", "Destroyer"],
         "column": 2,
         "row": 2
@@ -276,16 +343,30 @@
 	{
 		"name": "Electronic Countermeasures III",
 		"prerequisites": ["Electronic Countermeasures II"],
-		"uniques": ["[+10]% Strength <when defending>","[+10]% Strength <when fighting in [Asteroid Field] tiles>"],
+		"uniques": ["[+10]% Strength <when defending>","[+10]% Strength <when fighting in [Asteroid Field] tiles>","[+20]% Strength <when fighting in [Ring] tiles>"],
 		"unitTypes": ["Recon","Corvette","Frigate", "Destroyer"],
         "column": 2,
         "row": 3
 	},
 	{
+		"name": "Light Plating I",
+		"uniques": ["[+12]% Strength <when defending>", "[+1] HP when healing"],
+		"unitTypes": ["Recon","Corvette","Frigate", "Destroyer","Rocket Ship",],
+        "column": 13
+        "row": 1
+    },
+	{
+		"name": "Light Plating II",
+		"uniques": ["[+13]% Strength <when defending>", "[+1] HP when healing"],
+		"unitTypes": ["Destroyer","Rocket Ship",],
+        "column": 13
+        "row": 2
+    },
+	{
 		"name": "Mobility I",
 		"uniques": ["[+1] Movement"],
 		"unitTypes": ["Recon","Corvette","Frigate", "Destroyer","Rocket Ship",],
-        "column": 13
+        "column": 18
         "row": 1
 	},
 	{
@@ -293,7 +374,7 @@
 		"prerequisites": ["Mobility I"],
 		"uniques": ["[+1] Movement"],
 		"unitTypes": ["Recon","Corvette","Frigate","Rocket Ship",],
-        "column": 13
+        "column": 18
         "row": 2
 	},
 	
@@ -312,7 +393,7 @@
     },
 	{
 		"name": "Thick Plating II",
-		"prerequisites": ["Carrier Plating I", "Thick Plating I",],
+		"prerequisites": ["Carrier Plating I", "Light Plating II", "Thick Plating I",],
 		"uniques": ["[+25]% Strength <when defending>"],
 		"unitTypes": ["Light cruiser", "Cruiser", "Heavy Cruiser", "Battle Cruiser", "Battleship", "Battleship-carrier", "Dreadnought",],
         "column": 3,
@@ -492,7 +573,7 @@
 	{
 		"name": "Escape Engines",
 		"uniques": ["Can move after attacking", "[-50]% weight to this choice for AI decisions"],
-		"prerequisites": ["Artillery Engines", "Mobility II"],
+		"prerequisites": ["Artillery Engines", "Light Plating II", "Mobility II"],
 		"unitTypes": ["Space Artillery","Space Laser","Plasma Launcher", "Rocket Ship",],
         "column": 6,
         "row": 3
@@ -512,7 +593,7 @@
 		"prerequisites": ["Artillery Adjustments III", "Powerful Volley III", "Thick Plating III",],
 		"uniques": ["[+1] Range"],
 		"unitTypes": ["Battleship", "Battleship-carrier", "Dreadnought", "Space Artillery","Space Laser","Plasma Launcher"],
-		"column": 11
+		"column": 18
         "row": 3
 	},
 
@@ -613,7 +694,13 @@
 					],
     },
 	{
-		"name": "Bio Armour", //Will be updated further in future updates
+		"name": "Sneaky One",
+		"uniques": ["Invisible to non-adjacent units","[+50]% Strength <when fighting in [Asteroid Field] tiles>","[+50]% Strength <when fighting in [Ring] tiles>"],
+    },	
+	{
+		"name": "Bio Armour",
 		"uniques": ["[+35]% Strength <when defending>", "[+1] HP when healing"],
     },
+
+	
 ]

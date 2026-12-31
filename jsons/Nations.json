@@ -64,8 +64,16 @@
 		"innerColor": [203,119,35],
 		"uniqueName": "Ranged Mastery",
 		"uniques": [
-					"[+1] Movement <for [Artillery] units>",
-					"[+1] Sight <for [Artillery] units>",
+					"[+1] Movement <for [Artillery] units> <before discovering [The Great Shift]>",
+					"[+1] Sight <for [Artillery] units> <before discovering [The Great Shift]>",
+					
+					//Great Shift Boost
+					"[+2] Range for [Smallcraft] units> <after discovering [The Great Shift]>"
+					"[+2] Movement <for [Artillery] units> <after discovering [The Great Shift]>",
+					"[+2] Sight <for [Artillery] units> <after discovering [The Great Shift]>",
+					"[+1] Range for [Artillery] units> <after discovering [The Great Shift]>"
+										
+					
 					"Humans", "Machines", "Uplifted", "Clones", "AIs", "Bio Machines",
 					]			
 		"cities": ["Terras","Lunnari","Mari","Charos","Venn","Curiso","Juppa","Tassat","Tittor","Ernis","Palluki","Makremek","Sattric"
@@ -92,6 +100,11 @@
 		"uniques": [
 					//Buffs
 					"[+5 Happiness] [in capital]"
+
+					//Great Shift Boost
+					"[+3 Culture] from [Gas Giants] tiles [in all cities] <after discovering [The Great Shift]>"	
+					"[+10 Happiness] from [Gas Giants] tiles [in capital] <after discovering [The Great Shift]>"					
+
 					//Species Tags
 					"Iota Perseains",
 					],
@@ -123,6 +136,12 @@
 					//Debuff
 					"[-2 Happiness] [in capital]"
 					"[-1 Happiness] [in all cities]"
+										
+					//Great Shift Boost
+					"Earn [25]% of killed [Military] unit's [Cost] as [Gold] <after discovering [The Great Shift]>",
+					"[+1 Gold] [in all cities] <after discovering [The Great Shift]>"
+					
+					
 					//Species Tags
 					"Bazzikians", "Bazziktites"
 					],
@@ -151,6 +170,10 @@
 					"[+10]% Production when constructing [Frigate] units [in capital]",
 					"[+25]% Production when constructing [Destroyer] units [in capital]",
 					"[+33]% Production when constructing [Light cruiser] units [in capital]",
+
+					//Great Shift Boost
+					"[1] Happiness from each type of luxury resource <after discovering [The Great Shift]>",
+					"[10] Unit Supply <after discovering [The Great Shift]>"
 					
 					"Teallerians",
 					],
@@ -165,7 +188,7 @@
 		"preferredVictoryType": "Domination",
 
 		"startIntroPart1": "You are playing as the Human Empire! A faction with a long hystory going all the way back to Earth itself as the first Humans of the Human Empire were some of those who fled the home system during the earlier phases of the second great solar system war. They were mostly scientists and their famililes with a couple engeniers here and there aswell, Yet Unfortunatly they this small population of scientitists soon found themselves in one of the most hostile and competative corners of the known universe.",
-		"startIntroPart2": "Thus to survive they became the Human Empire their sociotity was forced to militerise up leading to many growing pains yet ensuring their surviveal in such a hostile region of space. Despite this under all their militerisim their old habbits such as a strong desire to explore the stars have never died down but rather had risen from the ashes leading to a odd combination of scicne and warfare.",
+		"startIntroPart2": "Thus to survive they became the Human Empire their sociotity was forced to militerise up leading to many growing pains yet ensuring their surviveal in such a hostile region of space. Despite this under all their militerisim their old habbits such as a strong desire to explore the stars have never died down but rather had risen from the ashes leading to a odd combination of sciecne and warfare.",
 		"declaringWar": "We'll cut straight to the chase. We don't like you, and we intend to take action regarding that.",
 		"attacked": "We warrned you not to take our kindess for weakness. Now it is time you regret making this fatal mistake.",
 		"defeated": "Do you think you have won? Today perhaps but your tomorrow looks bleak",
@@ -181,6 +204,12 @@
 				//	"[+1 Science] from [Lush Planet] tiles [in all cities]"
 				"[+1 Science] from [Planet] tiles [in all cities]"
 				"[-75]% Gold cost of acquiring tiles [in all cities]"
+				
+				//Great Shift Boost
+				"[+4 Science] from [Star] tiles [in all cities] <after discovering [The Great Shift]>"			
+				"Free Technology <every [15] turns> <after discovering [The Great Shift]>"	
+
+				
 				"Humans",
 					],
 		"cities": ["Earth 2", "Newmoon", "Redworld", "Veinly", "Little Mercury", "X", "Blueworld", "Skyless", "Rock", "EMC-775", "EMC-773", "EMC-778", "Wet World"]
@@ -214,6 +243,13 @@
 					//Hermates
 					"[+1 Production] [in all cities] <when at war>",
 					"[+3 Food] [in capital] <when not at war>",
+									
+					//Great Shift Boost
+					"[+2 Food] [in all cities] <when not at war> <after discovering [The Great Shift]>"
+					"[+1 Culture] [in all cities] <when not at war> <after discovering [The Great Shift]>"				
+					"[+5 Science] [in capital] <when at war> <after discovering [The Great Shift]>",
+
+								
 					"Terreviks",
 					],
 		"cities": ["Trevvik Nor", "Terrevon", "Gar Tervo", "Gur Harnar", "Trezikas", "Tonhas", "Ta'Hatta", "Gar Nevos", "Trevvik Kusc", "Yal Hatta", "Gar Ovter", "Gur Garrnon",]
@@ -236,25 +272,65 @@
 		"introduction": "Hello to the ones beyond the veil, We see you and we see that you have glipsed upon us aswell",
 		"tradeRequest": "Our offer, your choice.",
 		"outerColor": [33, 2, 225],
-		"innerColor": [98, 0, 164], // 15 0 112 was too dark may be used for a diffrent faction instead
+		"innerColor": [135, 157, 194], // 15 0 112 was too dark may be used for a diffrent faction instead
 		"favoredReligion": "Spode",
 		"uniqueName": "The living voids",
-		"uniques": [
+		"uniques": ["Zoician"
 					//Base Boosts
 					//"Starts with [???] adopted",	//May not add maybe will
 					"[-10]% Science cost of researching new Technologies",
 					"Each city founded increases Science cost of Technologies [+10]% less than normal", //Confusing
-					"May heal outside of friendly territory <during a Golden Age>"
-				 // "Notified of new Barbarian encampments" //Currently there are no Barbarians so this is innactive				
+					"Notified of new Barbarian encampments"			
 					//Onlt During Golden ages:	
+					"May heal outside of friendly territory <during a Golden Age>"
 					"No damage penalty for wounded units <during a Golden Age>",
 					"All healing effects doubled <during a Golden Age>",
 					"May heal outside of friendly territory <during a Golden Age>"
 					"[+1] Movement <during a Golden Age>",
+					
+					//Great Shift Boost
+					"When defeating a [Void Beast] unit, earn [100] Gold and recruit it  <after discovering [The Great Shift]>"
+ 
+ 
 					],
-		"cities": ["Singular Prime", "Second Eye", "Third Echo", "The Sqaure", "Fith Eye", "Sith Direction", "Cursed Void", "Sword", "Eghith World", "Largest Singular"]
+		"cities": ["Singular Prime", "Second Eye", "Third Echo", "The Sqaure", "Fifth Eye", "Sith Direction", "Cursed Void", "Sword", "Eghith World", "Largest Singular"]
 	},	
+	{	//A mysterious faction
+		"name": "Zoic Dominion",
+		"adjective": ["Zoician"],	
+		"leaderName": "The Unblinded One",
+		"preferredVictoryType": "Domination",
+
+		"startIntroPart1": "Sample text.",
+		"startIntroPart2": "Sample text.",
+		"declaringWar": "Your fate is dower",
+		"attacked": "A mistake was made, payment in time will be made",
+		"defeated": "We will meet again as the next relapse sets",
+		"introduction": "Hello to the ones from beyond the veil, We see you and we know you have glipsed upon us aswell",
+		"tradeRequest": "Our offer, your choice.",
+		"outerColor": [03, 0, 255],
+		"innerColor": [213, 252, 225],
+		"favoredReligion": "Spode",
+		"uniqueName": "The ancient voids",
+		"uniques": ["Zoician"
+					//Base Boosts
+					//Same species same Base Boosts
+					"[-10]% Science cost of researching new Technologies",
+					"Each city founded increases Science cost of Technologies [+10]% less than normal", //Confusing
+					"May heal outside of friendly territory <during a Golden Age>"
+					"Notified of new Barbarian encampments" //Currently there are no Barbarians so this is innactive				
+					//Golden age:	
+					"[+33]% Golden Age length"
+					"[+2] Sight <during a Golden Age>",
+					"[+20]% [Culture]  <during a Golden Age>"
+					"[+20]% [Science]  <during a Golden Age>"
 	
+					//Great Shift Boost
+					"When defeating a [Void Beast] unit, earn [100] Gold and recruit it  <after discovering [The Great Shift]>"
+					
+					],
+		"cities": ["Unity Orb", "Double Line", "Tripple Sphere", "Fourth Life", "Fifth Eye", "Sith Direction", "Cursed Void", "Sword", "Eghith World", "Largest Singular"]
+	},	
 	
 	{ //A coalition of Mechanicals
 		"name": "Mechan Alliance",
@@ -275,6 +351,15 @@
 		"uniqueName": "Mechanical Production"
 		"uniques": [
 					"[+1 Production] per [4] population [in all cities]"
+					
+					
+					//Great Shift Boost
+					"[+1 Production] from every [Industry] <after discovering [The Great Shift]>"
+					"[+1 Production] from every [Computers] <after discovering [The Great Shift]>",
+					"[+2 Production] [in all cities] <after discovering [The Great Shift]>"			
+					
+					
+					
 					"Machines", "AIs",
 					]			
 		"cities": [	"01000001","01000010","01000011","01000100","01000101",
@@ -306,6 +391,11 @@
 		"uniques": [
 					"[+10 Gold] [in capital] <before the [Improvement Era]>"
 					"[+5 Gold] [in all cities] <starting from the [Improvement Era]>"
+					
+					//Great Shift Boost					
+					"[+1 Gold] per [1] population [in all cities] <after discovering [The Great Shift]>"
+					
+					
 					]			
 		"cities": [	"Starpost A", "Starpost B", "Starpost C", "Starpost D", "Starpost E", "Starpost F", "Starpost G", "Starpost H",
 					"Starpost I", "Starpost J", "Starpost K", "Starpost L", "Starpost M", "Starpost N", "Starpost O", "Starpost P",
@@ -337,6 +427,10 @@
 					 "[7] units cost no maintenance <after discovering [Double Hangared Carriers]>", //10 total
 					 "No Maintenance costs for improvements in [Planet] tiles",
 					 "No Maintenance costs for improvements in [Asteroid] tiles",
+					 
+					//Great Shift Boost					
+					"[-20]% Culture cost of adopting new Policies <after discovering [The Great Shift]>"
+
 					]			
 		"cities": [	"Yabyab", "Holleris", "Yakko", "Mooj", "Vestalla", "Ulleris", "Hettko", "Vootak", "Mrokko", "Yazellos", "Helion",
 					"Skanntra", "Olberin Priso", "Nasha Nacha", "Kantellac", "Cosspia", "Hezziso", "Ziotonit", "Tenngoso", "Zooris",
@@ -362,6 +456,9 @@
 		"uniqueName": "Savages"
 		"uniques": [
 					"No movement cost to pillage"
+
+					//Great Shift Boost					
+					 "All newly-trained [Escort] units [in all cities] receive the [Harasser] promotion  <after discovering [The Great Shift]>"
 					]			
 		"cities": [	"Gooka", "Rooka", "Grudoo", "Groopoo", "Rookan", "Rarookoo", "Narun", "Gooroon", "Garra", "Gorro", "Girru", "Ruttu", "Groomoo",],
 	}
@@ -412,10 +509,14 @@
 					"Provides [1] [Blue Spice] <after discovering [Discovering Blue Spice]>"
 					"Provides [1] [Green Spice] <after discovering [Discovering Green Spice]>"
 					"Provides [1] [Pink Spice] <after discovering [Discovering Pink Spice]>"
-					"[+1 Gold] from [Spice] tiles [in all cities]"					
+					"Provides [1] [Purple Spice] <after discovering [Discovering Purple Spice]>"
+					"[+1 Gold] from [Spice] tiles [in all cities]"
+
+					//Great Shift Boost					
+					 "Reveals the entire map <after discovering [The Great Shift]>"							
 					]			
-		"cities": [	"Harvest", "Dust", "Sand", "Earth", "Ash", "Dirt", "Shard", "Fragment", "Glass", "Powder", "Flake", "Gravel", "Flint", 
-					"Dusts", "Sands", "Endless Earths", "Ashes", "Dirts", "Shards", "Fragments", "Shattered Glass", "Powders", "Flakes", "Great Gravel", "Flints",],
+		"cities": [	"Harvest", "Dust", "Sand",  "Ash", "Dirt", "Shard", "Fragment", "Glass", "Powder", "Flake", "Gravel", "Flint", "Earth", "Rubble", 
+					"Dusts", "Sands", "Endless Earths", "Ashes", "Dirts", "Shards", "Fragments", "Shattered Glass", "Powders", "Flakes", "Great Gravel", "Flints", "Seeds", "Specs", "pebbles",],
 	}	
 	
 	
@@ -479,6 +580,12 @@
 		"uniqueName": "Hope",
 		"uniques": [
 					"[+3 Culture, +3 Gold, +3 Happiness] [in capital] <when not at war>",
+					
+					
+					//Great Shift Boost					
+					"[+500 Culture, +500 Gold] <upon founding a city> <after discovering [The Great Shift]>"						
+					"[10]% Food is carried over after population increases [in all cities] <after discovering [The Great Shift]>"
+	
 					//will probably add more minor alien factions here
 					"Humans",  "Clones", "Birgians",
 					],
@@ -509,11 +616,39 @@
 					"Provides [1] [Iron] <after discovering [Asteroid Mining]>"
 					"Provides [2] [Iron] <after discovering [Fast Workships]>"
 					"Provides [2] [Iron] <after discovering [Mass Production Cruisers]>"
+					
+					//Great Shift Boost					
+					"[+2 Production, +1 Food] from [Metal] tiles [in all cities] <after discovering [The Great Shift]>",
+					
 					]			
 		"cities": [	"Ironnotaur Prime", "Ironnotaur Gakk", "Ironnotaur the Third", "Ironnis", "Orinnis", "Ironnotaur Takk", "Ironnotaur Sakk", "Glannis", "Prelannis", "Zevettannis"],
 	}	
 	
-	
+	{ 	//A species of aliens that live for the hunt
+		"name": "Præther",
+		"adjective": ["Prætherite"],			
+		"leaderName": "ÆK",
+		"preferredVictoryType": "Domination",
+		 
+		"startIntroPart1": "Sample text.",
+		"startIntroPart2": "Sample text.",
+		"declaringWar": "You are in our way, Beggon.",
+		"attacked": "You attack us, you are foolish. Do you really You expect to smash right through a wall of steel?",
+		"defeated": "Iron molten, heart aggon, so be it...",
+		"introduction": "Greetings we are Innotaurs we hail from the Innotaur Prime, who are you?",
+		"tradeRequest": "Will you trade with us?",
+		"innerColor": [255, 250, 0],
+		"outerColor": [101, 60, 42],
+		"uniqueName": "Huntsmen"
+		"uniques": ["[+50]% to Flank Attack bonuses",
+					"[+10]% Strength <vs [Alive] units>",
+					
+					//Great Shift Boost					
+					"[+1] Movement <after discovering [The Great Shift]>",
+					
+					]			
+		"cities": [	"Præthora", "Prett", "Ræthona", "Tætho", "Thettisa", "Praith", "Pæthosa", "Thallep", "Potho", "Tepp"],
+	}	
 	
 	
 	

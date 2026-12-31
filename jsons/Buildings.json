@@ -54,6 +54,7 @@
 		"culture": 1,
 		"gold": 1,
 		"happiness": 1,
+		"uniques": ["Gardens"],
 		"requiredTech": "Artificial Lighting",
 	},
 	{ 
@@ -65,7 +66,19 @@
 		"uniques": [
 					"[+1 Science] from [Void] tiles [in this city]",			
 					"[+1 Food] from [Void] tiles [in this city] <starting from the [Middle Post-Shift Era]>" ,	
-		//			"[+1 Production] from [Void] tiles [in this city] <starting from the [???]>" , //will add in the future	
+					"[+1 Production] from [Void] tiles [in this city] <starting from the [Exotic Era]>" ,
+					],
+	},
+	{ 
+		"name": "Voidrumbler",
+		"uniqueTo": "Zoic Dominion",
+		"cost": 300,
+		"maintenance": 1,
+		"requiredTech": "Space Travel",
+		"uniques": [
+					"[+1 Production] from [Void] tiles [in this city]",			
+					"[+1 Food] from [Void] tiles [in this city] <starting from the [Middle Post-Shift Era]>" ,	
+					"[+1 Science] from [Void] tiles [in this city] <starting from the [Exotic Era]>" ,
 					],
 	},
 	{ 
@@ -181,6 +194,23 @@
 			],
 		"requiredTech": "Asteroid Processing",
 	},
+	{ 
+		"name": "Hunting Hut",
+		"uniqueTo": "Præther",
+		"cost": 180,
+		"cityStrength": 1,
+		"food": 2,
+		"happiness": 2,
+		"production": 1,
+		"maintenance": 1,
+		"uniques": [
+			"Must have an owned [Creatures] within [3] tiles", 
+			"[+1 Food] from [Creatures] tiles [in this city]",
+			],
+		"requiredTech": "Silicon Armaments",
+	},
+
+
 
 
 
@@ -260,6 +290,7 @@
 		"name": "Flower Garden",
 		"food": 1,
 		"happiness": 1,
+		"uniques": ["Gardens"],
 		"requiredTech": "Entertainment Systems",
 	},
 	{ 
@@ -375,6 +406,7 @@
 		"name": "Laboratory",
 		"specialistSlots": {"Scientist": 1},
 		"science": 3,
+		"uniques": ["Laboratories"],
 		"requiredTech": "Economic Specialists",
 	},
 	{ 
@@ -411,7 +443,7 @@
 		"food": 1,
 		"maintenance": 1,
 		"requiredNearbyImprovedResources": ["Zobbzob Bug","Xeno Animals"],
-		"uniques": [
+		"uniques": ["Laboratories"
 					"[+1 Science] from [Zobbzob Bug] tiles [in this city]",
 					"[+1 Science] from [Xeno Animals] tiles [in this city]",
 					],
@@ -493,7 +525,7 @@
 		"food": 2,
 		"maintenance": 2,
 		"requiredNearbyImprovedResources": ["Zobbzob Bug","Xeno Animals","Space Whale","Letto Grass","Ancient Wood",],
-		"uniques": [
+		"uniques": ["Laboratories"
 					"Destroyed when the city is captured"
 					"Only available <if [Space Telescope] is constructed>",
 					"Only available <if [Laboratory] is constructed>",
@@ -689,7 +721,8 @@
 		"science": 4,
 		"food": 4,
 		"maintenance": 4,
-		"uniques": [//Bonuses
+		"uniques": ["Laboratories"
+					//Bonuses
 					"[+1 Food, +1 Gold] from [Farm] tiles [in this city]",
 					"[+1 Food, +1 Gold] from [Space Farm] tiles [in this city]",
 					"[+1 Food, +1 Gold] from [Fishery] tiles [in this city]",
@@ -948,7 +981,7 @@
 		"faith": 4,
 		"requiredBuilding": "Shrine",
 		"maintenance": 2,
-		"uniques": [
+		"uniques": ["Temples"
 					"Only available <when religion is enabled>", 
 					"Destroyed when the city is captured",
 					],
@@ -974,7 +1007,7 @@
 		"faith": 2,
 		"culture": 2,
 		"maintenance": 1,
-		"uniques": [
+		"uniques": ["Temples"
 					"Only available <when religion is enabled>", 
 					"Destroyed when the city is captured",
 					],
@@ -1253,7 +1286,7 @@
 					"Educational Institution", "Military Institution", 
 					],
 		"requiredBuilding": "Local Collage",
-		"requiredTech": "Stategists & Generals",
+		"requiredTech": "Strategists & Generals",
 	},
 	{ 
 		"name": "Military Academy",
@@ -1272,7 +1305,7 @@
 					"Educational Institution", "Military Institution", 
 					],
 		"requiredBuilding": "Military Collage",
-		"requiredTech": "Stategists & Generals",
+		"requiredTech": "Strategists & Generals",
 	},					
 	{ 
 		"name": "Shelter",
@@ -1291,11 +1324,40 @@
 		"maintenance": 10,
 		"uniques": ["Destroyed when the city is captured",],
 		"requiredTech": "Energy Fields"
-	},						
-					
-		
-
-			
+	},									
+	{ 
+		"name": "Manuton Factory",
+		"cost": 0,
+		"science": 4,
+		"production": 4,
+		"maintenance": 2,
+		"uniques": ["Industry",
+					"Costs [100] [Exotics]"	,],
+		"requiredBuilding": "Micro particle accelerator",
+		"requiredTech": "Industrial Exotics"
+	},			
+	{ 
+		"name": "Exotic Lab",
+		"specialistSlots": {"Scientist": 4, "Lab Assistent": 2, "Mathematician": 1,"Engineer": 1, "Chemist": 1,},
+		"science": 8,
+		"maintenance": 4,
+		"uniques": ["Laboratories"
+					"Provides [1] [Exotics]"],
+		"requiredBuilding": "Laboratory",
+		"requiredTech": "Artificial Exotics"
+	},		
+	{ 
+		"name": "Exotic City Defence Feild",
+		"specialistSlots": {"Scientist": 3, "Psychic Defender": 3, "Psychic Attacker": 3,},
+		"cityHealth": 200,
+		"maintenance": 10,
+		"uniques": ["Only available <if [Enhanced Psychic Defencive Array] is constructed> <in this city>"
+					"Destroyed when the city is captured",
+					"Consumes [1] [Exotics]",
+					],
+		"requiredTech": "Exotic Energy Shields",
+		"requiredBuilding": "City Defence Feild",
+	},		
 					
 					
 					
@@ -1341,10 +1403,10 @@
 		"science": 10,
 		"maintenance": 4,
 		"isNationalWonder": true,
-		"uniques": [
-		"Free Technology"
-		"Only available <if [Laboratory] is constructed in all [non-[Puppeted]] cities>", 
-		"Cost increases by [35] per owned city"
+		"uniques": ["Laboratories"
+					"Free Technology"
+					"Only available <if [Laboratory] is constructed in all [non-[Puppeted]] cities>", 
+					"Cost increases by [35] per owned city"
 		],
 		"requiredTech": "The Plasma Lab",
 	},	
@@ -1417,7 +1479,8 @@
 		"isNationalWonder": true,
 		"uniques": ["Only available <in cities without a [Psychic worship hall]>",
 					"Only available <when religion is enabled>", "Cost increases by [30] per owned city",
-					"Provides [1] [Consolidated Psychic Energy] <after discovering [Discovering Consolidated Psychic Energy]>",],
+					"Provides [1] [Consolidated Psychic Energy] <after discovering [Discovering Consolidated Psychic Energy]>",
+					"Provides [1] [Exotics] <after discovering [Artificial Exotics]>",],
 		"requiredTech": "Psychics Arts"
 	},
 	{
@@ -1437,7 +1500,7 @@
 		"culture": 3,
 		"happiness": 2,
 		"isNationalWonder": true,
-		"uniques": ["Cost increases by [30] per owned city"],
+		"uniques": ["Temples", "Cost increases by [30] per owned city"],
 		"requiredTech": "Psychic Temple"
 	},
 	{
@@ -1520,8 +1583,32 @@
 					"Cost increases by [30] per owned city"]	
 		"requiredTech": "The Podcaster Palace",
 	},	
+	{ 
+		"name": "National Exotic Lab",
+		"specialistSlots": {"Scientist": 6, "Lab Assistent": 4, "Mathematician": 2,"Engineer": 2, "Chemist": 2, "Astronomer": 2,},
+		"science": 12,
+		"maintenance": 10,
+		"isNationalWonder": true,
+		"uniques": ["Laboratories"
+					"Provides [5] [Exotics]",
+					"Only available <if [Exotic Lab] is constructed in all [non-[Puppeted]] cities>",],
+		"requiredTech": "Artificial Exotics"
+	},		
+		{ 
+		"name": "National Exotic Lab",
+		"specialistSlots": {"Scientist": 6, "Lab Assistent": 4, "Mathematician": 2,"Engineer": 2, "Chemist": 2, "Astronomer": 2,},
+		"science": 12,
+		"maintenance": 10,
+		"isNationalWonder": true,
+		"uniques": ["Laboratories"
+					"Provides [5] [Exotics]",
+					"Only available <if [Exotic Lab] is constructed in all [non-[Puppeted]] cities>",],
+		"requiredTech": "Exotic Era Wonders",
+	},			
 
-	
+
+
+
 
 
 	
@@ -1758,8 +1845,38 @@
 					]
 		"requiredTech": "The Unknowable Obelisk",
 	},
+	{ 
+		"name": "The Great Temple",
+		"specialistSlots": {"Spiritual Leader": 3, "Theologian": 6, "Philosopher": 2, "Muscitian": 2, "Artist": 2, "Architect": 1},
+		"faith": 20,
+		"culture": 12,
+		"happiness": 8,
+		"gold": 4,
+		"isWonder": true,
+		"uniques": ["Temples"
+					//main fuctionality
+					"Only available <when religion is enabled> <in cities following our religion>",
+					"Only available <if [Temple] is constructed in all [non-[Puppeted]] cities>", 
+					"Can be purchased for [20000] [Faith] [in all cities]"  // not cheep originally 10K
+					"Gain a free [Pantheon] belief"
+					"Gain a free [Follower] belief"
+					"Gain a free [Founder] belief"
+					"Gain a free [Enhancer] belief"
+					//Bonuses
+					"Empire enters a [120]-turn Golden Age"
+					"Free Great Person",
+					"Gain a free [Hall of Faith] [in this city]" //May end up causing loopholes but so be it
+					//Other restrictions
+					"Triggers a global alert upon completion"
+					"Cannot be hurried"
+					"Unbuildable"
+					],
+		"requiredTech": "Exotic Era Wonders",
+	},
 
-
+	
+	
+	
 	
 	
 	
